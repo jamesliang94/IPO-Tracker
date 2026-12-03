@@ -1,51 +1,16 @@
 {
-  "updated": "2026-12-02T12:24:42.173Z",
+  "updated": "2026-12-03T16:27:04.822Z",
   "summary": "",
   "companies": [
     {
-      "name": "Kraken",
+      "name": "FalconX",
       "cik": null,
       "status": "rumored",
-      "confidence": 1,
-      "signal": "Kalshi traders price 1% odds of a 2026 IPO",
+      "confidence": 35,
+      "signal": "FalconX Weighs Possible U.S. Listing - Wisevoter",
       "date": "2026-12-02",
-      "source": "https://kalshi.com/markets/kxipo/ipos/kxipo-26"
-    },
-    {
-      "name": "Celonis",
-      "cik": null,
-      "status": "rumored",
-      "confidence": 1,
-      "signal": "Kalshi traders price 1% odds of a 2026 IPO",
-      "date": "2026-12-02",
-      "source": "https://kalshi.com/markets/kxipo/ipos/kxipo-26"
-    },
-    {
-      "name": "Skims",
-      "cik": null,
-      "status": "rumored",
-      "confidence": 1,
-      "signal": "Kalshi traders price 1% odds of a 2026 IPO",
-      "date": "2026-12-02",
-      "source": "https://kalshi.com/markets/kxipo/ipos/kxipo-26"
-    },
-    {
-      "name": "Discord",
-      "cik": null,
-      "status": "rumored",
-      "confidence": 1,
-      "signal": "Kalshi traders price 1% odds of a 2026 IPO",
-      "date": "2026-12-02",
-      "source": "https://kalshi.com/markets/kxipo/ipos/kxipo-26"
-    },
-    {
-      "name": "Airwallex",
-      "cik": null,
-      "status": "rumored",
-      "confidence": 1,
-      "signal": "Kalshi traders price 1% odds of a 2026 IPO",
-      "date": "2026-12-02",
-      "source": "https://kalshi.com/markets/kxipo/ipos/kxipo-26"
+      "source": "https://news.google.com/rss/articles/CBMiggFBVV95cUxONWpobWJ4NF81M3pOWEhTX1dUOWowd1Q2OER1WXdsSHBCbG1aYzBjcUhwX1hra29GZldkaTk0U0xUT2tKYkRscjlnT0VjbERtVUlxZHlCRENDYV95UlhMRldMWjJMSzZvMmNwUFh2VFJOMzJhb3dwTm5fUUsxanQ0cDBB?oc=5",
+      "firstSeen": "2026-12-02"
     },
     {
       "name": "Lyft",
@@ -62,10 +27,20 @@
       "cik": null,
       "status": "rumored",
       "confidence": 35,
-      "signal": "Microchip to spin off data center business as PMC Solutions, plans IPO within 18 months - Business Upturn",
+      "signal": "Microchip to split off data center unit as PMC Solutions, plans IPO - MLQ.ai",
       "date": "2026-11-29",
-      "source": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQRmhmdFVIVHFPNUVlbmk3OWkxNTYwUkozVDhJRWdLRFlnSXJrbE5hSFlJTENTWmkyUUp2TjBSc2pXbFQzd01sN01YRDJNTV9vOXNQbFk1bmtsYTVoeVJPWkJrTF9rVElEUkFqeTdxeTJvUEdVZktSZVEwZjVmd19mWUF1OFNYTi1CaGFscDhldW9OSlB0ZUJuQmtXaU1JVWJncVhBRmhXVmhEalpfYXlsUFNYSVl6LThrU1RqN1dGOEI0aVhzLWc?oc=5",
+      "source": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNalRmZ0xRMUlpd3VIR0duSjJ4RXRTenpqT1VUOXhqcEhFa0dLanpoeXdEc0hGaXVDZzByd0NER0dMZHRRSEtnVFNxbFpHMEh0WHlUNktqZTFuQXRGc3Vtc0U4SE51ZkZ4UmFVWTVzZVZFc1VjYWlKdVVZamNQN3I0bmh1WkpMSGt3eXN1V3hGNlk?oc=5",
       "firstSeen": "2026-11-29"
+    },
+    {
+      "name": "Island",
+      "cik": null,
+      "status": "rumored",
+      "confidence": 15,
+      "signal": "Hiring spree, IPO ahead for unicorn Island - The Business Journals",
+      "date": "2026-11-20",
+      "source": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNQU5kUTBGUE9wOXFXU0tSSEdnRDl1MjBHMU5nU1AyQXlrZURTTmluT3hNX19FeUF4X20ydHFjUy0wOEt2VHQwY0l1WDRJNjRzUm1jQ1dwTGswTXI4dGNLN0NPSHRJaVBuLXFzcHRMOUpweEU3Nld2SXZnWU81SlFqNUVLVVdvSmR2SFJtZlRZQQ?oc=5",
+      "firstSeen": "2026-11-20"
     },
     {
       "name": "Perplexity",
@@ -102,9 +77,9 @@
       "cik": null,
       "status": "rumored",
       "confidence": 35,
-      "signal": "Wonder confidentially files for IPO as food delivery group seeks next funding phase - Traders Union",
+      "signal": "Marc Lore's Wonder confidentially files for IPO - CNBC",
       "date": "2026-11-05",
-      "source": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNaER1WmRkU09oUFpwN1N0X2pWLXpSR0w0bDlHX2dwc2I1UkZpRS1HRjhkWWhXbFNrUEprdU1YcFo1MEZnTmFESDhqcDlaUzg4RGVRNVNjX0V0M1pJcE9RNWF0MjlQVlNWSzZSdDVLTkxMMmJqdVpQdnNOY1dqTWRVVExBTk5VeFFVRVRTdQ?oc=5",
+      "source": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8zRm9VamxKVTBzRVFLbThDa3I2UGFpemtZNU1nX3ZVVENlbU85OW9DVHhpRldMdFgtTnZMLXhoQmg1YmJUSllwUlhGUDhlVUpaN1dyRjl6cUFVby12ZncwdGhnS19kOExnRm1HdFpoSk50OUYxcnfSAXtBVV95cUxNVVVnbjZ1N25BQnZldWRQMU93ckdiZ3pReV9DUFk2dlBDdU1hdkZNREQ3S1ppTXlmVTA0am93X1Q3cTVwU00yeTlJRk1XalhTSW84eloxSUZnZlVBTEhoS29lM1NkcEFrZERLRjNJbEl5ZXZiMWVrX3RTNms?oc=5",
       "firstSeen": "2026-11-05"
     },
     {
@@ -118,24 +93,13 @@
       "firstSeen": "2026-11-05"
     },
     {
-      "name": "Crescent Energy",
-      "cik": null,
-      "status": "rumored",
-      "confidence": 35,
-      "signal": "Crescent Energy files confidentially for Crescent Royalties IPO - Traders Union",
-      "date": "2026-11-02",
-      "source": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOLVRDUmY2SHgzU1phTnBWQS1BaExPZW1MbThMclVBSXhHbzJJak1FZUF4b2lBcW92NHp0QzZud1pLTzg1bkhQRXcxTGlxSHRXcTQ5U3k0RkFGTm5laUdsN2pWZjdDdFViSnl3dmMwd2p2c0p0ZFhEME9iMGw1a1l3SUNKTnQ1dGpMVVRZYnEtb1FiZVFt?oc=5",
-      "firstSeen": "2026-11-02"
-    },
-    {
-      "name": "Faire",
-      "cik": null,
-      "status": "rumored",
-      "confidence": 35,
-      "signal": "Wholesale marketplace Faire survived the ‘fog of crazy valuations.’ Now, it’s eyeing an IPO - Fortune",
-      "date": "2026-11-02",
-      "source": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQTVFsQU90dEJTNUN0c2dzQnR5SVcwNTJJOHlub0M3WmYtckYxbVl6dkdmX0FWVXMxY3dnUXlxV0E5MUVVQS10Z0toOElRVEwtYWdObW1ZSUJuVzQ2R1AwU2pqazBRMUxDT0ZVRHQ2MVkzWVE2Y0JBSHVwRE9PeWVFaHNzWnAzTUhhRTVtdEdjYndFanlsWkJzVnNJcnMzanoxUGx1MmhHQWhNZ0E?oc=5",
-      "firstSeen": "2026-11-02"
+      "name": "Park Ha Biological Technology Co., Ltd.",
+      "cik": "0001986247",
+      "status": "filed",
+      "confidence": 90,
+      "signal": "F-1 filed (foreign issuer)",
+      "date": "2026-12-03",
+      "source": "https://www.sec.gov/Archives/edgar/data/1986247/000149315226055163/0001493152-26-055163-index.htm"
     },
     {
       "name": "KAT Construction Services, Inc.",
@@ -145,6 +109,78 @@
       "signal": "S-1 amended",
       "date": "2026-12-02",
       "source": "https://www.sec.gov/Archives/edgar/data/2142104/000121390026125682/0001213900-26-125682-index.htm"
+    },
+    {
+      "name": "Conexeu Sciences Inc.",
+      "cik": "0002066836",
+      "status": "filed",
+      "confidence": 92,
+      "signal": "S-1 amended",
+      "date": "2026-12-02",
+      "source": "https://www.sec.gov/Archives/edgar/data/2066836/000106299326006370/0001062993-26-006370-index.htm"
+    },
+    {
+      "name": "Reformation Inc.",
+      "cik": "0001787117",
+      "status": "filed",
+      "confidence": 90,
+      "signal": "S-1 filed with SEC",
+      "date": "2026-12-02",
+      "source": "https://www.sec.gov/Archives/edgar/data/1787117/000162828026076886/0001628280-26-076886-index.htm"
+    },
+    {
+      "name": "Fairmount Biotech Opportunities Corp.",
+      "cik": "0002160342",
+      "status": "filed",
+      "confidence": 90,
+      "signal": "S-1 filed with SEC",
+      "date": "2026-12-02",
+      "source": "https://www.sec.gov/Archives/edgar/data/2160342/000110465926133855/0001104659-26-133855-index.htm"
+    },
+    {
+      "name": "CALLAN JMB INC.",
+      "cik": "0002032545",
+      "status": "filed",
+      "confidence": 90,
+      "signal": "S-1 filed with SEC",
+      "date": "2026-12-02",
+      "source": "https://www.sec.gov/Archives/edgar/data/2032545/000149315226055014/0001493152-26-055014-index.htm"
+    },
+    {
+      "name": "Londonla Inc.",
+      "cik": "0002146369",
+      "status": "filed",
+      "confidence": 92,
+      "signal": "S-1 amended",
+      "date": "2026-12-02",
+      "source": "https://www.sec.gov/Archives/edgar/data/2146369/000147793226007372/0001477932-26-007372-index.htm"
+    },
+    {
+      "name": "Vertical Data Inc.",
+      "cik": "0002033264",
+      "status": "filed",
+      "confidence": 90,
+      "signal": "S-1 filed with SEC",
+      "date": "2026-12-02",
+      "source": "https://www.sec.gov/Archives/edgar/data/2033264/000149315226054904/0001493152-26-054904-index.htm"
+    },
+    {
+      "name": "NeuroSense Therapeutics Ltd.",
+      "cik": "0001875091",
+      "status": "filed",
+      "confidence": 90,
+      "signal": "F-1 filed (foreign issuer)",
+      "date": "2026-12-02",
+      "source": "https://www.sec.gov/Archives/edgar/data/1875091/000121390026126046/0001213900-26-126046-index.htm"
+    },
+    {
+      "name": "Liftoff Mobile, Inc.",
+      "cik": "0001850351",
+      "status": "priced",
+      "confidence": 99,
+      "signal": "Final prospectus filed, deal priced",
+      "date": "2026-12-02",
+      "source": "https://www.sec.gov/Archives/edgar/data/1850351/000119312526485715/0001193125-26-485715-index.htm"
     },
     {
       "name": "Our Bond, Inc.",
@@ -163,15 +199,6 @@
       "signal": "S-1 amended",
       "date": "2026-12-01",
       "source": "https://www.sec.gov/Archives/edgar/data/1019034/000143774926038585/0001437749-26-038585-index.htm"
-    },
-    {
-      "name": "Conexeu Sciences Inc.",
-      "cik": "0002066836",
-      "status": "filed",
-      "confidence": 92,
-      "signal": "S-1 amended",
-      "date": "2026-12-01",
-      "source": "https://www.sec.gov/Archives/edgar/data/2066836/000106299326006358/0001062993-26-006358-index.htm"
     },
     {
       "name": "Guerrilla RF, Inc.",
@@ -262,15 +289,6 @@
       "signal": "S-1 filed with SEC",
       "date": "2026-11-30",
       "source": "https://www.sec.gov/Archives/edgar/data/1563568/000143774926038469/0001437749-26-038469-index.htm"
-    },
-    {
-      "name": "Reformation Inc.",
-      "cik": "0001787117",
-      "status": "filed",
-      "confidence": 90,
-      "signal": "S-1 filed with SEC",
-      "date": "2026-11-30",
-      "source": "https://www.sec.gov/Archives/edgar/data/1787117/000162828026076228/0001628280-26-076228-index.htm"
     },
     {
       "name": "Football Manager SPAC Inc.",
@@ -784,26 +802,6 @@
       "date": "2026-11-20",
       "source": "https://www.sec.gov/Archives/edgar/data/2101833/000110465926130613/0001104659-26-130613-index.htm",
       "description": "Nanotechnology company developing advanced materials."
-    },
-    {
-      "name": "Aptevo Therapeutics Inc.",
-      "cik": "0001671584",
-      "status": "filed",
-      "confidence": 90,
-      "signal": "S-1 filed with SEC",
-      "date": "2026-11-20",
-      "source": "https://www.sec.gov/Archives/edgar/data/1671584/000119312526470268/0001193125-26-470268-index.htm",
-      "description": "Biotech developing therapies for rare diseases."
-    },
-    {
-      "name": "Inmune Bio Inc.",
-      "cik": "0001711754",
-      "status": "filed",
-      "confidence": 90,
-      "signal": "S-1 filed with SEC",
-      "date": "2026-11-20",
-      "source": "https://www.sec.gov/Archives/edgar/data/1711754/000121390026122693/0001213900-26-122693-index.htm",
-      "description": "Biotech developing immunotherapies for autoimmune diseases."
     }
   ]
 }
