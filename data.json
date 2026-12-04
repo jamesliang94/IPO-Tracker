@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T16:27:04.822Z",
+  "updated": "2026-12-04T10:13:15.455Z",
   "summary": "",
   "companies": [
     {
@@ -31,6 +31,16 @@
       "date": "2026-11-29",
       "source": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNalRmZ0xRMUlpd3VIR0duSjJ4RXRTenpqT1VUOXhqcEhFa0dLanpoeXdEc0hGaXVDZzByd0NER0dMZHRRSEtnVFNxbFpHMEh0WHlUNktqZTFuQXRGc3Vtc0U4SE51ZkZ4UmFVWTVzZVZFc1VjYWlKdVVZamNQN3I0bmh1WkpMSGt3eXN1V3hGNlk?oc=5",
       "firstSeen": "2026-11-29"
+    },
+    {
+      "name": "Blockchain.com",
+      "cik": null,
+      "status": "rumored",
+      "confidence": 35,
+      "signal": "Blockchain(dot)com Files Confidentially for US IPO - CoinMarketCap",
+      "date": "2026-11-28",
+      "source": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOelFIb19JQTZoZ29wcjJYZmh6UHdZVngyZ3lPV1ZBWUZwSEE4Y1U4bGJ0eUlILVRhN2hRSEhYV29tdFZGSl94TTBmS2NkUHdBQ3JnOWtPTzRGTGdRV0lHcFQtQ3NqeWE1aVRqMFpVVV9SUkFGNWpzdkgtVTRtc01iSjBrTGNrUHNBZGpB?oc=5",
+      "firstSeen": "2026-11-28"
     },
     {
       "name": "Island",
@@ -102,6 +112,78 @@
       "source": "https://www.sec.gov/Archives/edgar/data/1986247/000149315226055163/0001493152-26-055163-index.htm"
     },
     {
+      "name": "CALLAN JMB INC.",
+      "cik": "0002032545",
+      "status": "filed",
+      "confidence": 92,
+      "signal": "S-1 amended",
+      "date": "2026-12-03",
+      "source": "https://www.sec.gov/Archives/edgar/data/2032545/000149315226055226/0001493152-26-055226-index.htm"
+    },
+    {
+      "name": "Encore Medical, Inc.",
+      "cik": "0001838003",
+      "status": "filed",
+      "confidence": 92,
+      "signal": "S-1 amended",
+      "date": "2026-12-03",
+      "source": "https://www.sec.gov/Archives/edgar/data/1838003/000110465926134394/0001104659-26-134394-index.htm"
+    },
+    {
+      "name": "Alaska Silver Corp.",
+      "cik": "0001893899",
+      "status": "filed",
+      "confidence": 90,
+      "signal": "S-1 filed with SEC",
+      "date": "2026-12-03",
+      "source": "https://www.sec.gov/Archives/edgar/data/1893899/000110465926134365/0001104659-26-134365-index.htm"
+    },
+    {
+      "name": "Xiasan Dynasty Co",
+      "cik": "0002149773",
+      "status": "filed",
+      "confidence": 90,
+      "signal": "S-1 filed with SEC",
+      "date": "2026-12-03",
+      "source": "https://www.sec.gov/Archives/edgar/data/2149773/000214977326000010/0002149773-26-000010-index.htm"
+    },
+    {
+      "name": "Torex Resources Inc.",
+      "cik": "0001561540",
+      "status": "filed",
+      "confidence": 90,
+      "signal": "F-1 filed (foreign issuer)",
+      "date": "2026-12-03",
+      "source": "https://www.sec.gov/Archives/edgar/data/1561540/000119312526487164/0001193125-26-487164-index.htm"
+    },
+    {
+      "name": "AKANDA CORP.",
+      "cik": "0001888014",
+      "status": "filed",
+      "confidence": 90,
+      "signal": "F-1 filed (foreign issuer)",
+      "date": "2026-12-03",
+      "source": "https://www.sec.gov/Archives/edgar/data/1888014/000121390026126504/0001213900-26-126504-index.htm"
+    },
+    {
+      "name": "VCI Global Ltd",
+      "cik": "0001930510",
+      "status": "filed",
+      "confidence": 92,
+      "signal": "F-1 amended",
+      "date": "2026-12-03",
+      "source": "https://www.sec.gov/Archives/edgar/data/1930510/000121390026126463/0001213900-26-126463-index.htm"
+    },
+    {
+      "name": "Reformation Inc.",
+      "cik": "0001787117",
+      "status": "priced",
+      "confidence": 99,
+      "signal": "Final prospectus filed, deal priced",
+      "date": "2026-12-03",
+      "source": "https://www.sec.gov/Archives/edgar/data/1787117/000162828026077078/0001628280-26-077078-index.htm"
+    },
+    {
       "name": "KAT Construction Services, Inc.",
       "cik": "0002142104",
       "status": "filed",
@@ -136,15 +218,6 @@
       "signal": "S-1 filed with SEC",
       "date": "2026-12-02",
       "source": "https://www.sec.gov/Archives/edgar/data/2160342/000110465926133855/0001104659-26-133855-index.htm"
-    },
-    {
-      "name": "CALLAN JMB INC.",
-      "cik": "0002032545",
-      "status": "filed",
-      "confidence": 90,
-      "signal": "S-1 filed with SEC",
-      "date": "2026-12-02",
-      "source": "https://www.sec.gov/Archives/edgar/data/2032545/000149315226055014/0001493152-26-055014-index.htm"
     },
     {
       "name": "Londonla Inc.",
@@ -752,56 +825,6 @@
       "date": "2026-11-20",
       "source": "https://www.sec.gov/Archives/edgar/data/1985554/000168316826008986/0001683168-26-008986-index.htm",
       "description": "Digital asset platform offering cryptocurrency services."
-    },
-    {
-      "name": "Axonex AI Group Ltd",
-      "cik": "0001998560",
-      "status": "filed",
-      "confidence": 90,
-      "signal": "F-1 filed (foreign issuer)",
-      "date": "2026-11-20",
-      "source": "https://www.sec.gov/Archives/edgar/data/1998560/000121390026122381/0001213900-26-122381-index.htm",
-      "description": "AI company developing autonomous vehicle solutions."
-    },
-    {
-      "name": "ConnectM Technology Solutions, Inc.",
-      "cik": "0001895249",
-      "status": "filed",
-      "confidence": 92,
-      "signal": "S-1 amended",
-      "date": "2026-11-20",
-      "source": "https://www.sec.gov/Archives/edgar/data/1895249/000110465926130675/0001104659-26-130675-index.htm",
-      "description": "Technology solutions provider for enterprise IT services."
-    },
-    {
-      "name": "TruGolf Holdings, Inc.",
-      "cik": "0001857086",
-      "status": "filed",
-      "confidence": 90,
-      "signal": "S-1 filed with SEC",
-      "date": "2026-11-20",
-      "source": "https://www.sec.gov/Archives/edgar/data/1857086/000149315226053580/0001493152-26-053580-index.htm",
-      "description": "Golf equipment manufacturer and retailer."
-    },
-    {
-      "name": "ContextLogic Holdings Inc.",
-      "cik": "0002064307",
-      "status": "filed",
-      "confidence": 90,
-      "signal": "S-1 filed with SEC",
-      "date": "2026-11-20",
-      "source": "https://www.sec.gov/Archives/edgar/data/2064307/000119312526470479/0001193125-26-470479-index.htm",
-      "description": "E-commerce platform operating Wish marketplace."
-    },
-    {
-      "name": "Forge Nano Holdings, Inc.",
-      "cik": "0002101833",
-      "status": "filed",
-      "confidence": 90,
-      "signal": "S-1 filed with SEC",
-      "date": "2026-11-20",
-      "source": "https://www.sec.gov/Archives/edgar/data/2101833/000110465926130613/0001104659-26-130613-index.htm",
-      "description": "Nanotechnology company developing advanced materials."
     }
   ]
 }
