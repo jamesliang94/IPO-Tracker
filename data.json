@@ -1,7 +1,16 @@
 {
-  "updated": "2026-12-04T10:13:15.455Z",
+  "updated": "2026-12-04T21:56:36.515Z",
   "summary": "",
   "companies": [
+    {
+      "name": "Discord",
+      "cik": null,
+      "status": "rumored",
+      "confidence": 1,
+      "signal": "Kalshi traders price 1% odds of a 2026 IPO",
+      "date": "2026-12-04",
+      "source": "https://kalshi.com/markets/kxipo/ipos/kxipo-26"
+    },
     {
       "name": "FalconX",
       "cik": null,
@@ -87,9 +96,9 @@
       "cik": null,
       "status": "rumored",
       "confidence": 35,
-      "signal": "Marc Lore's Wonder confidentially files for IPO - CNBC",
+      "signal": "Grubhub owner Wonder confidentially files for an IPO - MarketScale",
       "date": "2026-11-05",
-      "source": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8zRm9VamxKVTBzRVFLbThDa3I2UGFpemtZNU1nX3ZVVENlbU85OW9DVHhpRldMdFgtTnZMLXhoQmg1YmJUSllwUlhGUDhlVUpaN1dyRjl6cUFVby12ZncwdGhnS19kOExnRm1HdFpoSk50OUYxcnfSAXtBVV95cUxNVVVnbjZ1N25BQnZldWRQMU93ckdiZ3pReV9DUFk2dlBDdU1hdkZNREQ3S1ppTXlmVTA0am93X1Q3cTVwU00yeTlJRk1XalhTSW84eloxSUZnZlVBTEhoS29lM1NkcEFrZERLRjNJbEl5ZXZiMWVrX3RTNms?oc=5",
+      "source": "https://news.google.com/rss/articles/CBMingFBVV95cUxQanU2NWw3M1dpSHhuOTlUUExEbG9Ga0NxMDBaVDZWcG5fN0JBSjIzQW9PR3h0VWdrelNSOW5FeTllZVRkZUx0SWVKNExXRVVDWEU4TmduN3RZODMxaFFzdXRTRU5pdUFMeXFja25vVzBBbGN1R3JQTXdhUWhubFZobUpUa2t3QTdFLTZyWXZPYjIzYnI0QmpldW90WXlkZw?oc=5",
       "firstSeen": "2026-11-05"
     },
     {
@@ -97,10 +106,59 @@
       "cik": null,
       "status": "rumored",
       "confidence": 35,
-      "signal": "Marc Lore's Wonder confidentially files for IPO - CNBC",
+      "signal": "Marc Lore's Wonder Group confidentially files for US IPO - Reuters",
       "date": "2026-11-05",
-      "source": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8zRm9VamxKVTBzRVFLbThDa3I2UGFpemtZNU1nX3ZVVENlbU85OW9DVHhpRldMdFgtTnZMLXhoQmg1YmJUSllwUlhGUDhlVUpaN1dyRjl6cUFVby12ZncwdGhnS19kOExnRm1HdFpoSk50OUYxcnfSAXtBVV95cUxNVVVnbjZ1N25BQnZldWRQMU93ckdiZ3pReV9DUFk2dlBDdU1hdkZNREQ3S1ppTXlmVTA0am93X1Q3cTVwU00yeTlJRk1XalhTSW84eloxSUZnZlVBTEhoS29lM1NkcEFrZERLRjNJbEl5ZXZiMWVrX3RTNms?oc=5",
+      "source": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPTnlIQ0hVQ29sUEUxWUtXY0NnME1uZC1XdkliZWRTMTNJMHVpZ05pTnBJY2ludlVORDF1blh6RzFKeGRQMDVxR2NOMnNXYzg1UVJIY0w5YjFYSXVsQjdSVG5CMEZEMmtfSUZEeFpKbDIyd2hjNDY4dGMxRllIeHRLMnVvSkhla2pOazVLcVpvOU9CWW5BOEt1bjZvNjY?oc=5",
       "firstSeen": "2026-11-05"
+    },
+    {
+      "name": "LIBERTYSTREAM INFRASTRUCTURE PARTNERS INC.",
+      "cik": "0002107904",
+      "status": "filed",
+      "confidence": 92,
+      "signal": "S-1 amended",
+      "date": "2026-12-04",
+      "source": "https://www.sec.gov/Archives/edgar/data/2107904/000162828026077370/0001628280-26-077370-index.htm",
+      "description": "Infrastructure investment firm focusing on energy and utilities."
+    },
+    {
+      "name": "Card Edge Technology, Inc.",
+      "cik": "0002166322",
+      "status": "filed",
+      "confidence": 90,
+      "signal": "S-1 filed with SEC",
+      "date": "2026-12-04",
+      "source": "https://www.sec.gov/Archives/edgar/data/2166322/000118518526005793/0001185185-26-005793-index.htm",
+      "description": "Cardiac monitoring device manufacturer."
+    },
+    {
+      "name": "Palomino Laboratories Inc.",
+      "cik": "0001938569",
+      "status": "filed",
+      "confidence": 90,
+      "signal": "S-1 filed with SEC",
+      "date": "2026-12-04",
+      "source": "https://www.sec.gov/Archives/edgar/data/1938569/000149315226055394/0001493152-26-055394-index.htm",
+      "description": "Biotech developing oncology therapeutics."
+    },
+    {
+      "name": "BEHNEH Ltd",
+      "cik": "0002136246",
+      "status": "filed",
+      "confidence": 92,
+      "signal": "F-1 amended",
+      "date": "2026-12-04",
+      "source": "https://www.sec.gov/Archives/edgar/data/2136246/000121390026126787/0001213900-26-126787-index.htm"
+    },
+    {
+      "name": "Guerrilla RF, Inc.",
+      "cik": "0001832487",
+      "status": "priced",
+      "confidence": 99,
+      "signal": "Final prospectus filed, deal priced",
+      "date": "2026-12-04",
+      "source": "https://www.sec.gov/Archives/edgar/data/1832487/000143774926038931/0001437749-26-038931-index.htm",
+      "description": "RF solutions provider for medical devices."
     },
     {
       "name": "Park Ha Biological Technology Co., Ltd.",
@@ -109,7 +167,8 @@
       "confidence": 90,
       "signal": "F-1 filed (foreign issuer)",
       "date": "2026-12-03",
-      "source": "https://www.sec.gov/Archives/edgar/data/1986247/000149315226055163/0001493152-26-055163-index.htm"
+      "source": "https://www.sec.gov/Archives/edgar/data/1986247/000149315226055163/0001493152-26-055163-index.htm",
+      "description": "Biotech developing cell therapies."
     },
     {
       "name": "CALLAN JMB INC.",
@@ -127,7 +186,8 @@
       "confidence": 92,
       "signal": "S-1 amended",
       "date": "2026-12-03",
-      "source": "https://www.sec.gov/Archives/edgar/data/1838003/000110465926134394/0001104659-26-134394-index.htm"
+      "source": "https://www.sec.gov/Archives/edgar/data/1838003/000110465926134394/0001104659-26-134394-index.htm",
+      "description": "Orthopedic implant manufacturer."
     },
     {
       "name": "Alaska Silver Corp.",
@@ -136,7 +196,8 @@
       "confidence": 90,
       "signal": "S-1 filed with SEC",
       "date": "2026-12-03",
-      "source": "https://www.sec.gov/Archives/edgar/data/1893899/000110465926134365/0001104659-26-134365-index.htm"
+      "source": "https://www.sec.gov/Archives/edgar/data/1893899/000110465926134365/0001104659-26-134365-index.htm",
+      "description": "Silver mining company."
     },
     {
       "name": "Xiasan Dynasty Co",
@@ -154,7 +215,8 @@
       "confidence": 90,
       "signal": "F-1 filed (foreign issuer)",
       "date": "2026-12-03",
-      "source": "https://www.sec.gov/Archives/edgar/data/1561540/000119312526487164/0001193125-26-487164-index.htm"
+      "source": "https://www.sec.gov/Archives/edgar/data/1561540/000119312526487164/0001193125-26-487164-index.htm",
+      "description": "Mining company."
     },
     {
       "name": "AKANDA CORP.",
@@ -163,7 +225,8 @@
       "confidence": 90,
       "signal": "F-1 filed (foreign issuer)",
       "date": "2026-12-03",
-      "source": "https://www.sec.gov/Archives/edgar/data/1888014/000121390026126504/0001213900-26-126504-index.htm"
+      "source": "https://www.sec.gov/Archives/edgar/data/1888014/000121390026126504/0001213900-26-126504-index.htm",
+      "description": "Biotech developing oncology therapeutics."
     },
     {
       "name": "VCI Global Ltd",
@@ -172,7 +235,8 @@
       "confidence": 92,
       "signal": "F-1 amended",
       "date": "2026-12-03",
-      "source": "https://www.sec.gov/Archives/edgar/data/1930510/000121390026126463/0001213900-26-126463-index.htm"
+      "source": "https://www.sec.gov/Archives/edgar/data/1930510/000121390026126463/0001213900-26-126463-index.htm",
+      "description": "Private equity investment firm."
     },
     {
       "name": "Reformation Inc.",
@@ -181,7 +245,18 @@
       "confidence": 99,
       "signal": "Final prospectus filed, deal priced",
       "date": "2026-12-03",
-      "source": "https://www.sec.gov/Archives/edgar/data/1787117/000162828026077078/0001628280-26-077078-index.htm"
+      "source": "https://www.sec.gov/Archives/edgar/data/1787117/000162828026077078/0001628280-26-077078-index.htm",
+      "description": "Sustainable fashion retailer."
+    },
+    {
+      "name": "Football Manager SPAC Inc.",
+      "cik": "0002133939",
+      "status": "priced",
+      "confidence": 99,
+      "signal": "Final prospectus filed, deal priced",
+      "date": "2026-12-03",
+      "source": "https://www.sec.gov/Archives/edgar/data/2133939/000110465926134497/0001104659-26-134497-index.htm",
+      "description": "Special purpose acquisition company."
     },
     {
       "name": "KAT Construction Services, Inc.",
@@ -190,7 +265,8 @@
       "confidence": 92,
       "signal": "S-1 amended",
       "date": "2026-12-02",
-      "source": "https://www.sec.gov/Archives/edgar/data/2142104/000121390026125682/0001213900-26-125682-index.htm"
+      "source": "https://www.sec.gov/Archives/edgar/data/2142104/000121390026125682/0001213900-26-125682-index.htm",
+      "description": "Construction services provider."
     },
     {
       "name": "Conexeu Sciences Inc.",
@@ -199,7 +275,8 @@
       "confidence": 92,
       "signal": "S-1 amended",
       "date": "2026-12-02",
-      "source": "https://www.sec.gov/Archives/edgar/data/2066836/000106299326006370/0001062993-26-006370-index.htm"
+      "source": "https://www.sec.gov/Archives/edgar/data/2066836/000106299326006370/0001062993-26-006370-index.htm",
+      "description": "Biotech developing oncology therapeutics."
     },
     {
       "name": "Reformation Inc.",
@@ -208,7 +285,8 @@
       "confidence": 90,
       "signal": "S-1 filed with SEC",
       "date": "2026-12-02",
-      "source": "https://www.sec.gov/Archives/edgar/data/1787117/000162828026076886/0001628280-26-076886-index.htm"
+      "source": "https://www.sec.gov/Archives/edgar/data/1787117/000162828026076886/0001628280-26-076886-index.htm",
+      "description": "Sustainable fashion retailer."
     },
     {
       "name": "Fairmount Biotech Opportunities Corp.",
@@ -217,7 +295,8 @@
       "confidence": 90,
       "signal": "S-1 filed with SEC",
       "date": "2026-12-02",
-      "source": "https://www.sec.gov/Archives/edgar/data/2160342/000110465926133855/0001104659-26-133855-index.htm"
+      "source": "https://www.sec.gov/Archives/edgar/data/2160342/000110465926133855/0001104659-26-133855-index.htm",
+      "description": "Special purpose acquisition company."
     },
     {
       "name": "Londonla Inc.",
@@ -235,7 +314,8 @@
       "confidence": 90,
       "signal": "S-1 filed with SEC",
       "date": "2026-12-02",
-      "source": "https://www.sec.gov/Archives/edgar/data/2033264/000149315226054904/0001493152-26-054904-index.htm"
+      "source": "https://www.sec.gov/Archives/edgar/data/2033264/000149315226054904/0001493152-26-054904-index.htm",
+      "description": "Data analytics and AI solutions."
     },
     {
       "name": "NeuroSense Therapeutics Ltd.",
@@ -244,7 +324,8 @@
       "confidence": 90,
       "signal": "F-1 filed (foreign issuer)",
       "date": "2026-12-02",
-      "source": "https://www.sec.gov/Archives/edgar/data/1875091/000121390026126046/0001213900-26-126046-index.htm"
+      "source": "https://www.sec.gov/Archives/edgar/data/1875091/000121390026126046/0001213900-26-126046-index.htm",
+      "description": "Biotech developing neurodegenerative disease therapies."
     },
     {
       "name": "Liftoff Mobile, Inc.",
@@ -253,7 +334,8 @@
       "confidence": 99,
       "signal": "Final prospectus filed, deal priced",
       "date": "2026-12-02",
-      "source": "https://www.sec.gov/Archives/edgar/data/1850351/000119312526485715/0001193125-26-485715-index.htm"
+      "source": "https://www.sec.gov/Archives/edgar/data/1850351/000119312526485715/0001193125-26-485715-index.htm",
+      "description": "Mobile advertising platform."
     },
     {
       "name": "Our Bond, Inc.",
@@ -271,7 +353,8 @@
       "confidence": 92,
       "signal": "S-1 amended",
       "date": "2026-12-01",
-      "source": "https://www.sec.gov/Archives/edgar/data/1019034/000143774926038585/0001437749-26-038585-index.htm"
+      "source": "https://www.sec.gov/Archives/edgar/data/1019034/000143774926038585/0001437749-26-038585-index.htm",
+      "description": "Biotech developing diagnostic solutions."
     },
     {
       "name": "Guerrilla RF, Inc.",
@@ -280,7 +363,8 @@
       "confidence": 90,
       "signal": "S-1 filed with SEC",
       "date": "2026-12-01",
-      "source": "https://www.sec.gov/Archives/edgar/data/1832487/000143774926038575/0001437749-26-038575-index.htm"
+      "source": "https://www.sec.gov/Archives/edgar/data/1832487/000143774926038575/0001437749-26-038575-index.htm",
+      "description": "RF solutions provider for medical devices."
     },
     {
       "name": "Aimei Health Technology II Co., Ltd.",
@@ -289,7 +373,8 @@
       "confidence": 92,
       "signal": "S-1 amended",
       "date": "2026-12-01",
-      "source": "https://www.sec.gov/Archives/edgar/data/2045931/000192998026000613/0001929980-26-000613-index.htm"
+      "source": "https://www.sec.gov/Archives/edgar/data/2045931/000192998026000613/0001929980-26-000613-index.htm",
+      "description": "Biotech developing oncology therapeutics."
     },
     {
       "name": "PURPLE BIOTECH LTD.",
@@ -298,7 +383,8 @@
       "confidence": 90,
       "signal": "F-1 filed (foreign issuer)",
       "date": "2026-12-01",
-      "source": "https://www.sec.gov/Archives/edgar/data/1614744/000121390026125631/0001213900-26-125631-index.htm"
+      "source": "https://www.sec.gov/Archives/edgar/data/1614744/000121390026125631/0001213900-26-125631-index.htm",
+      "description": "Biotech developing oncology therapeutics."
     },
     {
       "name": "Brookfield Finance IV Inc.",
@@ -307,7 +393,8 @@
       "confidence": 90,
       "signal": "F-1 filed (foreign issuer)",
       "date": "2026-12-01",
-      "source": "https://www.sec.gov/Archives/edgar/data/2101125/000110465926133428/0001104659-26-133428-index.htm"
+      "source": "https://www.sec.gov/Archives/edgar/data/2101125/000110465926133428/0001104659-26-133428-index.htm",
+      "description": "Investment vehicle."
     },
     {
       "name": "Brookfield Finance V Inc.",
@@ -316,7 +403,8 @@
       "confidence": 90,
       "signal": "F-1 filed (foreign issuer)",
       "date": "2026-12-01",
-      "source": "https://www.sec.gov/Archives/edgar/data/2101124/000110465926133428/0001104659-26-133428-index.htm"
+      "source": "https://www.sec.gov/Archives/edgar/data/2101124/000110465926133428/0001104659-26-133428-index.htm",
+      "description": "Investment vehicle."
     },
     {
       "name": "Brookfield Finance II Inc.",
@@ -325,7 +413,8 @@
       "confidence": 90,
       "signal": "F-1 filed (foreign issuer)",
       "date": "2026-12-01",
-      "source": "https://www.sec.gov/Archives/edgar/data/1826334/000110465926133423/0001104659-26-133423-index.htm"
+      "source": "https://www.sec.gov/Archives/edgar/data/1826334/000110465926133423/0001104659-26-133423-index.htm",
+      "description": "Investment vehicle."
     },
     {
       "name": "Brookfield Finance Inc.",
@@ -370,7 +459,8 @@
       "confidence": 92,
       "signal": "S-1 amended",
       "date": "2026-11-30",
-      "source": "https://www.sec.gov/Archives/edgar/data/2133939/000110465926132765/0001104659-26-132765-index.htm"
+      "source": "https://www.sec.gov/Archives/edgar/data/2133939/000110465926132765/0001104659-26-132765-index.htm",
+      "description": "Special purpose acquisition company."
     },
     {
       "name": "GeoVax Labs, Inc.",
@@ -388,7 +478,8 @@
       "confidence": 90,
       "signal": "S-1 filed with SEC",
       "date": "2026-11-30",
-      "source": "https://www.sec.gov/Archives/edgar/data/1850351/000119312526480878/0001193125-26-480878-index.htm"
+      "source": "https://www.sec.gov/Archives/edgar/data/1850351/000119312526480878/0001193125-26-480878-index.htm",
+      "description": "Mobile advertising platform."
     },
     {
       "name": "NON INVASIVE MONITORING SYSTEMS INC /FL/",
@@ -705,126 +796,6 @@
       "date": "2026-11-24",
       "source": "https://www.sec.gov/Archives/edgar/data/2148546/000110465926131695/0001104659-26-131695-index.htm",
       "description": "Mobile phone manufacturer."
-    },
-    {
-      "name": "BIOVIE INC.",
-      "cik": "0001580149",
-      "status": "filed",
-      "confidence": 90,
-      "signal": "S-1 filed with SEC",
-      "date": "2026-11-24",
-      "source": "https://www.sec.gov/Archives/edgar/data/1580149/000152013826000524/0001520138-26-000524-index.htm",
-      "description": "Develops novel therapeutics for metabolic diseases"
-    },
-    {
-      "name": "Guitar Group Ltd",
-      "cik": "0002127447",
-      "status": "filed",
-      "confidence": 92,
-      "signal": "F-1 amended",
-      "date": "2026-11-24",
-      "source": "https://www.sec.gov/Archives/edgar/data/2127447/000118518526005604/0001185185-26-005604-index.htm",
-      "description": "Retailer of musical instruments and accessories."
-    },
-    {
-      "name": "ROZE AI INC.",
-      "cik": "0002075335",
-      "status": "filed",
-      "confidence": 92,
-      "signal": "F-1 amended",
-      "date": "2026-11-24",
-      "source": "https://www.sec.gov/Archives/edgar/data/2075335/000121390026123776/0001213900-26-123776-index.htm",
-      "description": "AI-driven solutions for healthcare diagnostics"
-    },
-    {
-      "name": "Regen BioPharma Inc",
-      "cik": "0001589150",
-      "status": "filed",
-      "confidence": 90,
-      "signal": "S-1 filed with SEC",
-      "date": "2026-11-23",
-      "source": "https://www.sec.gov/Archives/edgar/data/1589150/000149315226053831/0001493152-26-053831-index.htm",
-      "description": "Develops regenerative medicine and cell therapies"
-    },
-    {
-      "name": "PGGC Technology Holding Group Inc.",
-      "cik": "0002159455",
-      "status": "filed",
-      "confidence": 90,
-      "signal": "S-1 filed with SEC",
-      "date": "2026-11-23",
-      "source": "https://www.sec.gov/Archives/edgar/data/2159455/000152013826000519/0001520138-26-000519-index.htm",
-      "description": "Invests in and develops technology solutions"
-    },
-    {
-      "name": "LIBERTYSTREAM INFRASTRUCTURE PARTNERS INC.",
-      "cik": "0002107904",
-      "status": "filed",
-      "confidence": 90,
-      "signal": "S-1 filed with SEC",
-      "date": "2026-11-23",
-      "source": "https://www.sec.gov/Archives/edgar/data/2107904/000162828026075512/0001628280-26-075512-index.htm",
-      "description": "Invests in data center and fiber infrastructure assets."
-    },
-    {
-      "name": "Biointra, Corp",
-      "cik": "0002053365",
-      "status": "filed",
-      "confidence": 90,
-      "signal": "S-1 filed with SEC",
-      "date": "2026-11-23",
-      "source": "https://www.sec.gov/Archives/edgar/data/2053365/000205336526000010/0002053365-26-000010-index.htm",
-      "description": "Develops intravascular imaging systems for cardiovascular procedures."
-    },
-    {
-      "name": "HYDROFARM HOLDINGS GROUP, INC.",
-      "cik": "0001695295",
-      "status": "filed",
-      "confidence": 92,
-      "signal": "S-1 amended",
-      "date": "2026-11-23",
-      "source": "https://www.sec.gov/Archives/edgar/data/1695295/000143774926038103/0001437749-26-038103-index.htm",
-      "description": "Operates hydroponic farms for sustainable agriculture."
-    },
-    {
-      "name": "Earlens Corp",
-      "cik": "0001490171",
-      "status": "filed",
-      "confidence": 90,
-      "signal": "S-1 filed with SEC",
-      "date": "2026-11-23",
-      "source": "https://www.sec.gov/Archives/edgar/data/1490171/000119312526472933/0001193125-26-472933-index.htm",
-      "description": "Implantable drug delivery system for chronic pain management"
-    },
-    {
-      "name": "CLEARONE INC",
-      "cik": "0000840715",
-      "status": "filed",
-      "confidence": 92,
-      "signal": "S-1 amended",
-      "date": "2026-11-23",
-      "source": "https://www.sec.gov/Archives/edgar/data/840715/000175392626002234/0001753926-26-002234-index.htm",
-      "description": "Ultrasound therapy device for tinnitus and hearing disorders"
-    },
-    {
-      "name": "LIS Technologies Inc",
-      "cik": "0001973276",
-      "status": "filed",
-      "confidence": 92,
-      "signal": "S-1 amended",
-      "date": "2026-11-20",
-      "source": "https://www.sec.gov/Archives/edgar/data/1973276/000149315226053406/0001493152-26-053406-index.htm",
-      "description": "Software solutions provider for logistics and supply chain."
-    },
-    {
-      "name": "ALPHA DIGITAL VOLTZ INC.",
-      "cik": "0001985554",
-      "status": "filed",
-      "confidence": 90,
-      "signal": "S-1 filed with SEC",
-      "date": "2026-11-20",
-      "source": "https://www.sec.gov/Archives/edgar/data/1985554/000168316826008986/0001683168-26-008986-index.htm",
-      "description": "Digital asset platform offering cryptocurrency services."
     }
   ]
 }
