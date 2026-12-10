@@ -1,7 +1,17 @@
 {
-  "updated": "2026-12-09T00:39:27.652Z",
+  "updated": "2026-12-10T05:01:05.331Z",
   "summary": "",
   "companies": [
+    {
+      "name": "OpenAI",
+      "cik": null,
+      "status": "rumored",
+      "confidence": 35,
+      "signal": "OpenAI tells employees it must ‘lean into the pressures’ of being public company - CNBC",
+      "date": "2026-12-04",
+      "source": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPOXpuV0lKaThFQlVfZnhQZ255LXB2NlJMVm1OdnRiUzBtc2R5Z3FYOVoyeFd5MTdIYXZLeGRxSE4wSGl6UzdaSlR6a3NMbW5obHlKQUVvbmo1c1VJUFc3c1NsOUV2RGJjOVNWVkRaeGJuOG0xNzNaamFTYUpLVUlkOUVIejRzenc2bTNSNEVVWDlHU09KYmNQd2dDMS1xcV9yWDdIdlA5Zk95b3E5TFJvand4ei1FZ9IBuwFBVV95cUxQVHJNTHVVN09DYnVnY2hnMm0zWllpWFVjb1dfLXE3R1Z5YWFNbTVjTTE1Y0xXajRjd0VBQU1oVFQzSkVwa3pmTUdYdmZwSHl2UVNIT2taWXpDcXdGNnhwbFZkejA5em8tTzdGYzlhMWVBNGhGWFB3OUs3a2FIaHhQdXBVQWJWTUVIVlBhOS1xdFM4cWU1TWI1WC0xeTJRQUlfYUk0NERSNElBa3NLUGtkbVlQMHo5WGIyT3BB?oc=5",
+      "firstSeen": "2026-12-04"
+    },
     {
       "name": "FalconX",
       "cik": null,
@@ -63,14 +73,103 @@
       "firstSeen": "2026-11-17"
     },
     {
-      "name": "Anthropic",
-      "cik": null,
-      "status": "rumored",
-      "confidence": 35,
-      "signal": "Anthropic Prepares to Push Ahead With IPO Despite Market Jitters - WSJ",
-      "date": "2026-11-09",
-      "source": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRlNNX2c5SGV4WXdpZ2Utb2NzU0NhVlpUM3MwWEZ3bFdyVHZ5cDZGbnJSWVpEelJrZ0tCQTZrNjUyRTFaLW1JeGxucWtvcEJwOXUyQkwzUkpPQUNEYTFobG9qc3oyTVhHb1VCeDRPck1xU2lla1NtMlY5VkExdmJobDJ6U01LbHgzYjZFTmFHYzFCVjRfM1VxRVJIeE40d3REMXlqT01qQnh5TEg1?oc=5",
-      "firstSeen": "2026-11-09"
+      "name": "Stewards, Inc.",
+      "cik": "0001795851",
+      "status": "filed",
+      "confidence": 92,
+      "signal": "S-1 amended",
+      "date": "2026-12-09",
+      "source": "https://www.sec.gov/Archives/edgar/data/1795851/000166357726000387/0001663577-26-000387-index.htm"
+    },
+    {
+      "name": "Kalohexis, Inc.",
+      "cik": "0002135148",
+      "status": "filed",
+      "confidence": 92,
+      "signal": "S-1 amended",
+      "date": "2026-12-09",
+      "source": "https://www.sec.gov/Archives/edgar/data/2135148/000149315226056063/0001493152-26-056063-index.htm"
+    },
+    {
+      "name": "Judys Acquisition",
+      "cik": "0002163649",
+      "status": "filed",
+      "confidence": 90,
+      "signal": "S-1 filed with SEC",
+      "date": "2026-12-09",
+      "source": "https://www.sec.gov/Archives/edgar/data/2163649/000118518526005904/0001185185-26-005904-index.htm"
+    },
+    {
+      "name": "CYABRA, INC.",
+      "cik": "0002032341",
+      "status": "filed",
+      "confidence": 90,
+      "signal": "S-1 filed with SEC",
+      "date": "2026-12-09",
+      "source": "https://www.sec.gov/Archives/edgar/data/2032341/000121390026128080/0001213900-26-128080-index.htm"
+    },
+    {
+      "name": "Uranium Royalty Corp.",
+      "cik": "0002143673",
+      "status": "filed",
+      "confidence": 92,
+      "signal": "S-1 amended",
+      "date": "2026-12-09",
+      "source": "https://www.sec.gov/Archives/edgar/data/2143673/000149315226056046/0001493152-26-056046-index.htm"
+    },
+    {
+      "name": "CPL Biopharma, Inc./NY",
+      "cik": "0002081284",
+      "status": "filed",
+      "confidence": 90,
+      "signal": "S-1 filed with SEC",
+      "date": "2026-12-09",
+      "source": "https://www.sec.gov/Archives/edgar/data/2081284/000149315226055860/0001493152-26-055860-index.htm"
+    },
+    {
+      "name": "Red Wisdom Creation Ltd",
+      "cik": "0002078532",
+      "status": "filed",
+      "confidence": 92,
+      "signal": "F-1 amended",
+      "date": "2026-12-09",
+      "source": "https://www.sec.gov/Archives/edgar/data/2078532/000121390026127940/0001213900-26-127940-index.htm"
+    },
+    {
+      "name": "SOLV Energy, Inc.",
+      "cik": "0002065636",
+      "status": "priced",
+      "confidence": 99,
+      "signal": "Final prospectus filed, deal priced",
+      "date": "2026-12-09",
+      "source": "https://www.sec.gov/Archives/edgar/data/2065636/000119312526492198/0001193125-26-492198-index.htm"
+    },
+    {
+      "name": "Arxis, Inc.",
+      "cik": "0002093536",
+      "status": "priced",
+      "confidence": 99,
+      "signal": "Final prospectus filed, deal priced",
+      "date": "2026-12-09",
+      "source": "https://www.sec.gov/Archives/edgar/data/2093536/000119312526492185/0001193125-26-492185-index.htm"
+    },
+    {
+      "name": "PURPLE BIOTECH LTD.",
+      "cik": "0001614744",
+      "status": "priced",
+      "confidence": 99,
+      "signal": "Final prospectus filed, deal priced",
+      "date": "2026-12-09",
+      "source": "https://www.sec.gov/Archives/edgar/data/1614744/000121390026127856/0001213900-26-127856-index.htm"
+    },
+    {
+      "name": "LIBERTYSTREAM INFRASTRUCTURE PARTNERS INC.",
+      "cik": "0002107904",
+      "status": "priced",
+      "confidence": 98,
+      "signal": "Exchange registration, listing imminent",
+      "date": "2026-12-09",
+      "source": "https://www.sec.gov/Archives/edgar/data/2107904/000162828026078074/0001628280-26-078074-index.htm"
     },
     {
       "name": "LIBERTYSTREAM INFRASTRUCTURE PARTNERS INC.",
@@ -79,8 +178,7 @@
       "confidence": 92,
       "signal": "S-1 amended",
       "date": "2026-12-08",
-      "source": "https://www.sec.gov/Archives/edgar/data/2107904/000162828026077839/0001628280-26-077839-index.htm",
-      "description": "Infrastructure investment firm focusing on energy and utilities."
+      "source": "https://www.sec.gov/Archives/edgar/data/2107904/000162828026077839/0001628280-26-077839-index.htm"
     },
     {
       "name": "Timwood Holdings Ltd",
@@ -89,8 +187,7 @@
       "confidence": 92,
       "signal": "F-1 amended",
       "date": "2026-12-08",
-      "source": "https://www.sec.gov/Archives/edgar/data/2092291/000118518526005845/0001185185-26-005845-index.htm",
-      "description": "Timberland investment and forestry management company."
+      "source": "https://www.sec.gov/Archives/edgar/data/2092291/000118518526005845/0001185185-26-005845-index.htm"
     },
     {
       "name": "Stratum Holdings Corp.",
@@ -99,8 +196,7 @@
       "confidence": 90,
       "signal": "S-1 filed with SEC",
       "date": "2026-12-08",
-      "source": "https://www.sec.gov/Archives/edgar/data/1879403/000143774926039155/0001437749-26-039155-index.htm",
-      "description": "Real estate investment trust specializing in industrial properties."
+      "source": "https://www.sec.gov/Archives/edgar/data/1879403/000143774926039155/0001437749-26-039155-index.htm"
     },
     {
       "name": "KUSTOM ENTERTAINMENT, INC.",
@@ -109,8 +205,7 @@
       "confidence": 90,
       "signal": "S-1 filed with SEC",
       "date": "2026-12-08",
-      "source": "https://www.sec.gov/Archives/edgar/data/1342958/000149315226055877/0001493152-26-055877-index.htm",
-      "description": "Video game developer and publisher."
+      "source": "https://www.sec.gov/Archives/edgar/data/1342958/000149315226055877/0001493152-26-055877-index.htm"
     },
     {
       "name": "Nexalin Technology, Inc.",
@@ -119,8 +214,7 @@
       "confidence": 90,
       "signal": "S-1 filed with SEC",
       "date": "2026-12-08",
-      "source": "https://www.sec.gov/Archives/edgar/data/1527352/000182912626013243/0001829126-26-013243-index.htm",
-      "description": "Medical device company developing tinnitus treatment."
+      "source": "https://www.sec.gov/Archives/edgar/data/1527352/000182912626013243/0001829126-26-013243-index.htm"
     },
     {
       "name": "SPECIFICITY, INC.",
@@ -129,8 +223,7 @@
       "confidence": 90,
       "signal": "S-1 filed with SEC",
       "date": "2026-12-08",
-      "source": "https://www.sec.gov/Archives/edgar/data/1840102/000152013826000561/0001520138-26-000561-index.htm",
-      "description": "Biopharmaceutical company developing antibody therapeutics."
+      "source": "https://www.sec.gov/Archives/edgar/data/1840102/000152013826000561/0001520138-26-000561-index.htm"
     },
     {
       "name": "TFI International Inc.",
@@ -139,8 +232,16 @@
       "confidence": 90,
       "signal": "F-1 filed (foreign issuer)",
       "date": "2026-12-08",
-      "source": "https://www.sec.gov/Archives/edgar/data/1588823/000119312526491040/0001193125-26-491040-index.htm",
-      "description": "Global logistics and freight forwarding services."
+      "source": "https://www.sec.gov/Archives/edgar/data/1588823/000119312526491040/0001193125-26-491040-index.htm"
+    },
+    {
+      "name": "Arxis, Inc.",
+      "cik": "0002093536",
+      "status": "filed",
+      "confidence": 90,
+      "signal": "S-1 filed with SEC",
+      "date": "2026-12-08",
+      "source": "https://www.sec.gov/Archives/edgar/data/2093536/000095010326019018/0000950103-26-019018-index.htm"
     },
     {
       "name": "Soluna Holdings, Inc",
@@ -191,16 +292,6 @@
       "date": "2026-12-07",
       "source": "https://www.sec.gov/Archives/edgar/data/2065636/000119312526488937/0001193125-26-488937-index.htm",
       "description": "Renewable energy developer and operator."
-    },
-    {
-      "name": "Arxis, Inc.",
-      "cik": "0002093536",
-      "status": "filed",
-      "confidence": 90,
-      "signal": "S-1 filed with SEC",
-      "date": "2026-12-07",
-      "source": "https://www.sec.gov/Archives/edgar/data/2093536/000119312526488910/0001193125-26-488910-index.htm",
-      "description": "Software company providing data analytics solutions."
     },
     {
       "name": "ARES STRATEGIC MINING INC.",
@@ -643,15 +734,6 @@
       "source": "https://www.sec.gov/Archives/edgar/data/2156248/000149315226054330/0001493152-26-054330-index.htm"
     },
     {
-      "name": "Stewards, Inc.",
-      "cik": "0001795851",
-      "status": "filed",
-      "confidence": 90,
-      "signal": "S-1 filed with SEC",
-      "date": "2026-11-27",
-      "source": "https://www.sec.gov/Archives/edgar/data/1795851/000166357726000370/0001663577-26-000370-index.htm"
-    },
-    {
       "name": "AUDDIA INC.",
       "cik": "0001554818",
       "status": "filed",
@@ -718,36 +800,6 @@
       "date": "2026-11-25",
       "source": "https://www.sec.gov/Archives/edgar/data/1712356/000119312526477968/0001193125-26-477968-index.htm",
       "description": "Canadian electric utility provider."
-    },
-    {
-      "name": "EON Resources Inc.",
-      "cik": "0001842556",
-      "status": "filed",
-      "confidence": 92,
-      "signal": "S-1 amended",
-      "date": "2026-11-25",
-      "source": "https://www.sec.gov/Archives/edgar/data/1842556/000121390026124137/0001213900-26-124137-index.htm",
-      "description": "Gold and base metals mining company."
-    },
-    {
-      "name": "Kalohexis, Inc.",
-      "cik": "0002135148",
-      "status": "filed",
-      "confidence": 90,
-      "signal": "S-1 filed with SEC",
-      "date": "2026-11-25",
-      "source": "https://www.sec.gov/Archives/edgar/data/2135148/000149315226054198/0001493152-26-054198-index.htm",
-      "description": "Biotech developing gene therapies for rare diseases."
-    },
-    {
-      "name": "DarkPulse, Inc.",
-      "cik": "0000866439",
-      "status": "filed",
-      "confidence": 90,
-      "signal": "S-1 filed with SEC",
-      "date": "2026-11-25",
-      "source": "https://www.sec.gov/Archives/edgar/data/866439/000168316826009139/0001683168-26-009139-index.htm",
-      "description": "Cybersecurity firm offering threat intelligence."
     }
   ]
 }
