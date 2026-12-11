@@ -1,7 +1,27 @@
 {
-  "updated": "2026-12-10T05:01:05.331Z",
+  "updated": "2026-12-11T07:05:03.742Z",
   "summary": "",
   "companies": [
+    {
+      "name": "Plaid",
+      "cik": null,
+      "status": "rumored",
+      "confidence": 35,
+      "signal": "Plaid May Pursue IPO as Early as Q1 2027 at $15 Billion Valuation, Report Says - Wisevoter",
+      "date": "2026-12-11",
+      "source": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8yLXZnTVpyZzUwRHhOWXpPcEp4TklxX0M4R3MtTDMyRjZPMkI1ZWh5UFh2YWpkMHR4eDBhRk1BYmhSNnNZZk9xUHA0cVdLbURaN1d6R0NlXy10QmFScHJkdGpNRHBNUVc0YnVQZkdYZnhhTVZ3Znc?oc=5",
+      "firstSeen": "2026-12-11"
+    },
+    {
+      "name": "InDrive",
+      "cik": null,
+      "status": "rumored",
+      "confidence": 35,
+      "signal": "InDrive Considers United States Initial Public Offering as Early as 2027 - Wisevoter",
+      "date": "2026-12-11",
+      "source": "https://news.google.com/rss/articles/CBMid0FVX3lxTE8tOHZrVDdPMFhUMkFyNnR0b0lqTzY3dDA1NzZGTWk1dDBMNnF3Wmp2RkxNX3pvNW9oTm9RQnYwMDJpUGlCUTNfZjZuTERtMlJkS1JkaFJPTm4wdUtKbnA4MXFpQmhFRUY1a0c4OWZxeTVOSUhLaW5J?oc=5",
+      "firstSeen": "2026-12-11"
+    },
     {
       "name": "OpenAI",
       "cik": null,
@@ -67,10 +87,55 @@
       "cik": null,
       "status": "rumored",
       "confidence": 35,
-      "signal": "Perplexity CEO Aravind Srinivas hints at possible 2027 IPO as revenue crosses $1 billion - ET Enterprise AI",
+      "signal": "Perplexity may advance IPO timeline; CEO Aravind Srinivas says listing could come as early as 2027 - The Economic Times",
       "date": "2026-11-17",
-      "source": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxObVYyR0tjcGRzeVlHaW5XQkNkQXZwX0ZMM19HT09ub3BHNFB6aXQ2d2s3eVVsTkxNd0ZpSVc5YzJUcFBJblQwR3F1RVktaDEtaEdzVjBFNTJrREc1b1lHbFc1TFEwNW55QUprUHc2MHdnS3lSeVpEVHVYWE13MHlQTTJwb1lTX3J3N3JCRXdPZk5DdmpEaS1KcUhRbjA2Q0FDZDJUYUkwUWxVeDF0Sldxc3R3amlBSjBzRTJfWHhKUThiaDBxRU5xOWVzU0xiRFJkMDVpQVU1alU4QXh1Rk5NclFLcDVIYjNOQ2p5alNoNzZnR1XSAfgBQVVfeXFMT19XbjMzRFF3WmppNkFKTXhoX2Z5MGNleDc5WGFoSnRIZ2RkYTVmWWtVRnFielFmQklwUFFWZlI2TjNUYnRILVBzS1dDdE8xb0lPRUhHdXJaZFRpWkdIa3oyUnhuazlzSnlrNjZYZWh4bDRzQjJmTW1pdEpka0JmV0tJNmIwNW9jdm15RnZlWkVvWnRIaWhEODFVSTdNZURWZ0djTUxWS19iamxUbG5KMTl6akJJNWpIR1pJdGhXZ0xkMENvTmVhWFdsNDhXdE5mQkJDNWhLV3lLcXZycHp6eHlSOGxFWllnV1pheE41UDFvRGlFVUVCTG4?oc=5",
+      "source": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQMm5IUVpMYmVacWM4NVk4MmppWjBjSDlFdUU3TEJmTE9QbGdjclNBc3JaT0IzZDFYekthR1Nmc3dUNG9YcDdZa0tjQU1PX2J2WGhhOE1KTWE1WTR5LTJnYm94SzdSMTZXeUdWNkwyX0VsX05lWkF3alF3YVZqTWZqQ3ZnLURNLXdxOG1XdG9pdHhXRlBqRVJfdDBMYVVYTWx0cmhrR0lyTk9FckZxY0RYc2FySmRPTDY4Ym96Q012VHUyWVBCR2VTVk9keUpWUEJvQUZDZWI1SHNuX2tXMVJyakdqenlHR3d5YUNTdGdPZmxLQ01Hck1vMHFvWGRSMjUzMC0zZGtJQVh4QmZz0gGSAkFVX3lxTE9sRC11eGJyaTVzUDdhbHB3Yy1Rd1pUd2R1X2hrZkdFSVFZM3BIelpvdHFYODRwc2h1UVlzOUpoNm9sVW1UU0Rsck1zSWhwdkFzOTlPNzBlR1NmNjgtWHYwdloxU0pINk1lT3JQRXdNS0gxZmZIQkZDS01yQ3ZBaTlXdDFacEJWejZlNWt5UFhaT210aktwdktOX01ZTDZvWDZlTGI3aWNlblFxeS1renQ1WUNfR1IxRm5icW1oNjNYajVMZHBhdUo4SkduT0tEaTJydHNRbmx3X2Q4bDNlNTFLNXlSa2ZJMWZsM2pZeEJQck1ZRksxdzZCNVVrMktZbk9ieTY1REd0QzNmY1pDbmNnT0E?oc=5",
       "firstSeen": "2026-11-17"
+    },
+    {
+      "name": "ABVC BIOPHARMA, INC.",
+      "cik": "0001173313",
+      "status": "filed",
+      "confidence": 90,
+      "signal": "S-1 filed with SEC",
+      "date": "2026-12-10",
+      "source": "https://www.sec.gov/Archives/edgar/data/1173313/000121390026128390/0001213900-26-128390-index.htm"
+    },
+    {
+      "name": "Holvek Technologies Corp",
+      "cik": "0002161470",
+      "status": "filed",
+      "confidence": 92,
+      "signal": "S-1 amended",
+      "date": "2026-12-10",
+      "source": "https://www.sec.gov/Archives/edgar/data/2161470/000216147026000004/0002161470-26-000004-index.htm"
+    },
+    {
+      "name": "PHAOS TECHNOLOGY HOLDINGS (CAYMAN) Ltd",
+      "cik": "0002024258",
+      "status": "filed",
+      "confidence": 92,
+      "signal": "F-1 amended",
+      "date": "2026-12-10",
+      "source": "https://www.sec.gov/Archives/edgar/data/2024258/000149315226056196/0001493152-26-056196-index.htm"
+    },
+    {
+      "name": "Koei Group Co., Ltd.",
+      "cik": "0002070087",
+      "status": "filed",
+      "confidence": 92,
+      "signal": "F-1 amended",
+      "date": "2026-12-10",
+      "source": "https://www.sec.gov/Archives/edgar/data/2070087/000149315226056126/0001493152-26-056126-index.htm"
+    },
+    {
+      "name": "CITYLIFE CREATOR Ltd",
+      "cik": "0002057930",
+      "status": "filed",
+      "confidence": 90,
+      "signal": "F-1 filed (foreign issuer)",
+      "date": "2026-12-10",
+      "source": "https://www.sec.gov/Archives/edgar/data/2057930/000168316826009399/0001683168-26-009399-index.htm"
     },
     {
       "name": "Stewards, Inc.",
@@ -170,6 +235,33 @@
       "signal": "Exchange registration, listing imminent",
       "date": "2026-12-09",
       "source": "https://www.sec.gov/Archives/edgar/data/2107904/000162828026078074/0001628280-26-078074-index.htm"
+    },
+    {
+      "name": "Tempest Therapeutics, Inc.",
+      "cik": "0001544227",
+      "status": "filed",
+      "confidence": 90,
+      "signal": "S-1 filed with SEC",
+      "date": "2026-12-09",
+      "source": "https://www.sec.gov/Archives/edgar/data/1544227/000121390026128135/0001213900-26-128135-index.htm"
+    },
+    {
+      "name": "GOWell Energy Technology",
+      "cik": "0002097702",
+      "status": "filed",
+      "confidence": 90,
+      "signal": "F-1 filed (foreign issuer)",
+      "date": "2026-12-09",
+      "source": "https://www.sec.gov/Archives/edgar/data/2097702/000121390026128123/0001213900-26-128123-index.htm"
+    },
+    {
+      "name": "Hacker Interstellar Inc.",
+      "cik": "0002070237",
+      "status": "filed",
+      "confidence": 92,
+      "signal": "F-1 amended",
+      "date": "2026-12-09",
+      "source": "https://www.sec.gov/Archives/edgar/data/2070237/000121390026128116/0001213900-26-128116-index.htm"
     },
     {
       "name": "LIBERTYSTREAM INFRASTRUCTURE PARTNERS INC.",
@@ -732,74 +824,6 @@
       "signal": "F-1 amended",
       "date": "2026-11-27",
       "source": "https://www.sec.gov/Archives/edgar/data/2156248/000149315226054330/0001493152-26-054330-index.htm"
-    },
-    {
-      "name": "AUDDIA INC.",
-      "cik": "0001554818",
-      "status": "filed",
-      "confidence": 90,
-      "signal": "S-1 filed with SEC",
-      "date": "2026-11-27",
-      "source": "https://www.sec.gov/Archives/edgar/data/1554818/000168316826009163/0001683168-26-009163-index.htm"
-    },
-    {
-      "name": "Atrium Therapeutics, Inc.",
-      "cik": "0002093101",
-      "status": "filed",
-      "confidence": 90,
-      "signal": "S-1 filed with SEC",
-      "date": "2026-11-27",
-      "source": "https://www.sec.gov/Archives/edgar/data/2093101/000119312526480175/0001193125-26-480175-index.htm",
-      "description": "Develops novel therapeutics for rare diseases"
-    },
-    {
-      "name": "DataMeds AI, Inc.",
-      "cik": "0002030763",
-      "status": "filed",
-      "confidence": 92,
-      "signal": "S-1 amended",
-      "date": "2026-11-27",
-      "source": "https://www.sec.gov/Archives/edgar/data/2030763/000149315226054462/0001493152-26-054462-index.htm",
-      "description": "AI platform for medical data analytics"
-    },
-    {
-      "name": "Elvictor Group, Inc.",
-      "cik": "0001741489",
-      "status": "filed",
-      "confidence": 90,
-      "signal": "S-1 filed with SEC",
-      "date": "2026-11-27",
-      "source": "https://www.sec.gov/Archives/edgar/data/1741489/000121390026124391/0001213900-26-124391-index.htm"
-    },
-    {
-      "name": "bioAffinity Technologies, Inc.",
-      "cik": "0001712762",
-      "status": "filed",
-      "confidence": 92,
-      "signal": "S-1 amended",
-      "date": "2026-11-25",
-      "source": "https://www.sec.gov/Archives/edgar/data/1712762/000149315226054208/0001493152-26-054208-index.htm",
-      "description": "Biotech developing affinity purification technologies."
-    },
-    {
-      "name": "Hydro One Holdings Ltd",
-      "cik": "0001742574",
-      "status": "filed",
-      "confidence": 90,
-      "signal": "F-1 filed (foreign issuer)",
-      "date": "2026-11-25",
-      "source": "https://www.sec.gov/Archives/edgar/data/1742574/000119312526477968/0001193125-26-477968-index.htm",
-      "description": "Canadian electric utility provider."
-    },
-    {
-      "name": "Hydro One Ltd",
-      "cik": "0001712356",
-      "status": "filed",
-      "confidence": 90,
-      "signal": "F-1 filed (foreign issuer)",
-      "date": "2026-11-25",
-      "source": "https://www.sec.gov/Archives/edgar/data/1712356/000119312526477968/0001193125-26-477968-index.htm",
-      "description": "Canadian electric utility provider."
     }
   ]
 }
