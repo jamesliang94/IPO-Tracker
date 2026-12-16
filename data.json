@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T06:58:15.857Z",
+  "updated": "2026-12-16T22:10:14.139Z",
   "summary": "",
   "companies": [
     {
@@ -31,6 +31,16 @@
       "date": "2026-12-11",
       "source": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOV1I0ZnBkOGJ6cWkxdXpLM1VLWmRqNk54UVJkR00yZ2hLM1hMQ1BubHM5Wng3eTYtR0JoUW9jZlZnUngzQ0ZJbkg5WmZEajVuQkR5cVdmSkM2NzNJWUp5ZDBsXzZFeDFVSVhoRHY4eDJvb21wR29WQzI3LVc1eFg5YzZmei1JUUZJWU5uQTd2RlR2VU9RbjBfeVRzYXJjNU5zbkY1NDRneFBBTGY5ZXc?oc=5",
       "firstSeen": "2026-12-11"
+    },
+    {
+      "name": "Authentic Brands",
+      "cik": null,
+      "status": "rumored",
+      "confidence": 35,
+      "signal": "Report: Authentic Brands Lines Up Banks for New York IPO - The Business of Fashion",
+      "date": "2026-12-07",
+      "source": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQWjh3YVFtOXZJTU9VOGg3TEJaU0lMSHBvVGNxYkZyLXQ5TWRKNXBkdmlVZ1ZWampMX0U5ZUQxdWFMM2Jna2piZEhsWmJUcldaRUoyNzg4ZlJhdFRyZjM5bEttNG1KYy1Bcm5hQnNfVk9UTEEyN0VyQURjWmdwMDlYVmpVWE0xM1hEbWgydm15aDJlRU56UEt3YVVGQkJJZHJhTEMyQw?oc=5",
+      "firstSeen": "2026-12-07"
     },
     {
       "name": "OpenAI",
@@ -123,6 +133,24 @@
       "firstSeen": "2026-11-17"
     },
     {
+      "name": "Founder Group Ltd",
+      "cik": "0001989930",
+      "status": "filed",
+      "confidence": 92,
+      "signal": "F-1 amended",
+      "date": "2026-12-16",
+      "source": "https://www.sec.gov/Archives/edgar/data/1989930/000121390026130122/0001213900-26-130122-index.htm"
+    },
+    {
+      "name": "60 DEGREES PHARMACEUTICALS, INC.",
+      "cik": "0001946563",
+      "status": "filed",
+      "confidence": 92,
+      "signal": "S-1 amended",
+      "date": "2026-12-16",
+      "source": "https://www.sec.gov/Archives/edgar/data/1946563/000121390026130144/0001213900-26-130144-index.htm"
+    },
+    {
       "name": "American Barrick Gold Corp",
       "cik": "0002162540",
       "status": "filed",
@@ -175,6 +203,33 @@
       "signal": "F-1 filed (foreign issuer)",
       "date": "2026-12-15",
       "source": "https://www.sec.gov/Archives/edgar/data/1916241/000118518526006056/0001185185-26-006056-index.htm"
+    },
+    {
+      "name": "AEI CapForce II Investment Corp",
+      "cik": "0001875655",
+      "status": "filed",
+      "confidence": 92,
+      "signal": "S-1 amended",
+      "date": "2026-12-15",
+      "source": "https://www.sec.gov/Archives/edgar/data/1875655/000149315226056931/0001493152-26-056931-index.htm"
+    },
+    {
+      "name": "AMERICAN REBEL HOLDINGS INC",
+      "cik": "0001648087",
+      "status": "filed",
+      "confidence": 90,
+      "signal": "S-1 filed with SEC",
+      "date": "2026-12-15",
+      "source": "https://www.sec.gov/Archives/edgar/data/1648087/000149315226056909/0001493152-26-056909-index.htm"
+    },
+    {
+      "name": "TRANSCANADA PIPELINES LTD",
+      "cik": "0000099070",
+      "status": "filed",
+      "confidence": 90,
+      "signal": "F-1 filed (foreign issuer)",
+      "date": "2026-12-15",
+      "source": "https://www.sec.gov/Archives/edgar/data/99070/000119312526498088/0001193125-26-498088-index.htm"
     },
     {
       "name": "AKANDA CORP.",
@@ -717,15 +772,6 @@
       "description": "Quantum computing and software solutions."
     },
     {
-      "name": "Founder Group Ltd",
-      "cik": "0001989930",
-      "status": "filed",
-      "confidence": 90,
-      "signal": "F-1 filed (foreign issuer)",
-      "date": "2026-12-04",
-      "source": "https://www.sec.gov/Archives/edgar/data/1989930/000121390026126990/0001213900-26-126990-index.htm"
-    },
-    {
       "name": "Park Ha Biological Technology Co., Ltd.",
       "cik": "0001986247",
       "status": "filed",
@@ -841,26 +887,6 @@
       "signal": "S-1 amended",
       "date": "2026-12-02",
       "source": "https://www.sec.gov/Archives/edgar/data/2146369/000147793226007372/0001477932-26-007372-index.htm"
-    },
-    {
-      "name": "Vertical Data Inc.",
-      "cik": "0002033264",
-      "status": "filed",
-      "confidence": 90,
-      "signal": "S-1 filed with SEC",
-      "date": "2026-12-02",
-      "source": "https://www.sec.gov/Archives/edgar/data/2033264/000149315226054904/0001493152-26-054904-index.htm",
-      "description": "Data analytics and AI solutions."
-    },
-    {
-      "name": "NeuroSense Therapeutics Ltd.",
-      "cik": "0001875091",
-      "status": "filed",
-      "confidence": 90,
-      "signal": "F-1 filed (foreign issuer)",
-      "date": "2026-12-02",
-      "source": "https://www.sec.gov/Archives/edgar/data/1875091/000121390026126046/0001213900-26-126046-index.htm",
-      "description": "Biotech developing neurodegenerative disease therapies."
     }
   ]
 }
