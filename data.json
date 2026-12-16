@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T11:20:13.059Z",
+  "updated": "2026-12-16T06:58:15.857Z",
   "summary": "",
   "companies": [
     {
@@ -123,6 +123,60 @@
       "firstSeen": "2026-11-17"
     },
     {
+      "name": "American Barrick Gold Corp",
+      "cik": "0002162540",
+      "status": "filed",
+      "confidence": 92,
+      "signal": "S-1 amended",
+      "date": "2026-12-15",
+      "source": "https://www.sec.gov/Archives/edgar/data/2162540/000119312526497719/0001193125-26-497719-index.htm"
+    },
+    {
+      "name": "BirchBioMed Inc.",
+      "cik": "0001670747",
+      "status": "filed",
+      "confidence": 92,
+      "signal": "S-1 amended",
+      "date": "2026-12-15",
+      "source": "https://www.sec.gov/Archives/edgar/data/1670747/000149315226056874/0001493152-26-056874-index.htm"
+    },
+    {
+      "name": "Our Bond, Inc.",
+      "cik": "0001756064",
+      "status": "filed",
+      "confidence": 90,
+      "signal": "S-1 filed with SEC",
+      "date": "2026-12-15",
+      "source": "https://www.sec.gov/Archives/edgar/data/1756064/000149315226056865/0001493152-26-056865-index.htm"
+    },
+    {
+      "name": "Superplanet, Inc.",
+      "cik": "0001621672",
+      "status": "filed",
+      "confidence": 90,
+      "signal": "S-1 filed with SEC",
+      "date": "2026-12-15",
+      "source": "https://www.sec.gov/Archives/edgar/data/1621672/000143774926039840/0001437749-26-039840-index.htm"
+    },
+    {
+      "name": "Alopexx, Inc.",
+      "cik": "0001880995",
+      "status": "filed",
+      "confidence": 92,
+      "signal": "S-1 amended",
+      "date": "2026-12-15",
+      "source": "https://www.sec.gov/Archives/edgar/data/1880995/000121390026129488/0001213900-26-129488-index.htm"
+    },
+    {
+      "name": "ParaZero Technologies Ltd.",
+      "cik": "0001916241",
+      "status": "filed",
+      "confidence": 90,
+      "signal": "F-1 filed (foreign issuer)",
+      "date": "2026-12-15",
+      "source": "https://www.sec.gov/Archives/edgar/data/1916241/000118518526006056/0001185185-26-006056-index.htm"
+    },
+    {
       "name": "AKANDA CORP.",
       "cik": "0001888014",
       "status": "filed",
@@ -211,15 +265,6 @@
       "signal": "S-1 amended",
       "date": "2026-12-11",
       "source": "https://www.sec.gov/Archives/edgar/data/1554818/000168316826009456/0001683168-26-009456-index.htm"
-    },
-    {
-      "name": "American Barrick Gold Corp",
-      "cik": "0002162540",
-      "status": "filed",
-      "confidence": 92,
-      "signal": "S-1 amended",
-      "date": "2026-12-11",
-      "source": "https://www.sec.gov/Archives/edgar/data/2162540/000119312526494442/0001193125-26-494442-index.htm"
     },
     {
       "name": "Tailored Brands, Inc. / DE",
@@ -417,16 +462,6 @@
       "signal": "Final prospectus filed, deal priced",
       "date": "2026-12-09",
       "source": "https://www.sec.gov/Archives/edgar/data/2093536/000119312526492185/0001193125-26-492185-index.htm"
-    },
-    {
-      "name": "PURPLE BIOTECH LTD.",
-      "cik": "0001614744",
-      "status": "priced",
-      "confidence": 99,
-      "signal": "Final prospectus filed, deal priced",
-      "date": "2026-12-09",
-      "source": "https://www.sec.gov/Archives/edgar/data/1614744/000121390026127856/0001213900-26-127856-index.htm",
-      "description": "Biopharmaceutical company focusing on oncology"
     },
     {
       "name": "LIBERTYSTREAM INFRASTRUCTURE PARTNERS INC.",
@@ -660,16 +695,6 @@
       "signal": "F-1 amended",
       "date": "2026-12-04",
       "source": "https://www.sec.gov/Archives/edgar/data/2136246/000121390026126787/0001213900-26-126787-index.htm"
-    },
-    {
-      "name": "Guerrilla RF, Inc.",
-      "cik": "0001832487",
-      "status": "priced",
-      "confidence": 99,
-      "signal": "Final prospectus filed, deal priced",
-      "date": "2026-12-04",
-      "source": "https://www.sec.gov/Archives/edgar/data/1832487/000143774926038931/0001437749-26-038931-index.htm",
-      "description": "Wireless communications technology company."
     },
     {
       "name": "GeoVax Labs, Inc.",
