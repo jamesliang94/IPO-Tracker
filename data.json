@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T18:56:21.464Z",
+  "updated": "2026-12-17T23:31:17.487Z",
   "summary": "",
   "companies": [
     {
@@ -185,8 +185,7 @@
       "confidence": 99,
       "signal": "Final prospectus filed, deal priced",
       "date": "2026-12-17",
-      "source": "https://www.sec.gov/Archives/edgar/data/1527352/000182912626013539/0001829126-26-013539-index.htm",
-      "description": "Data integration and analytics platform provider"
+      "source": "https://www.sec.gov/Archives/edgar/data/1527352/000182912626013539/0001829126-26-013539-index.htm"
     },
     {
       "name": "Fairmount Biotech Opportunities Corp.",
@@ -196,6 +195,24 @@
       "signal": "Exchange registration, listing imminent",
       "date": "2026-12-17",
       "source": "https://www.sec.gov/Archives/edgar/data/2160342/000110465926138126/0001104659-26-138126-index.htm"
+    },
+    {
+      "name": "Aupenheim Holdings Inc.",
+      "cik": "0002159516",
+      "status": "filed",
+      "confidence": 92,
+      "signal": "S-1 amended",
+      "date": "2026-12-17",
+      "source": "https://www.sec.gov/Archives/edgar/data/2159516/000118518526006122/0001185185-26-006122-index.htm"
+    },
+    {
+      "name": "MINERALRITE Corp",
+      "cik": "0001096296",
+      "status": "filed",
+      "confidence": 90,
+      "signal": "S-1 filed with SEC",
+      "date": "2026-12-17",
+      "source": "https://www.sec.gov/Archives/edgar/data/1096296/000153949726003359/0001539497-26-003359-index.htm"
     },
     {
       "name": "Founder Group Ltd",
@@ -494,7 +511,8 @@
       "confidence": 92,
       "signal": "S-1 amended",
       "date": "2026-12-10",
-      "source": "https://www.sec.gov/Archives/edgar/data/2049977/000121390026128488/0001213900-26-128488-index.htm"
+      "source": "https://www.sec.gov/Archives/edgar/data/2049977/000121390026128488/0001213900-26-128488-index.htm",
+      "description": "Investment holding company focusing on technology ventures."
     },
     {
       "name": "Stewards, Inc.",
@@ -562,7 +580,8 @@
       "confidence": 92,
       "signal": "F-1 amended",
       "date": "2026-12-09",
-      "source": "https://www.sec.gov/Archives/edgar/data/2078532/000121390026127940/0001213900-26-127940-index.htm"
+      "source": "https://www.sec.gov/Archives/edgar/data/2078532/000121390026127940/0001213900-26-127940-index.htm",
+      "description": "Creative agency offering branding, design, and digital solutions."
     },
     {
       "name": "SOLV Energy, Inc.",
@@ -581,7 +600,8 @@
       "confidence": 99,
       "signal": "Final prospectus filed, deal priced",
       "date": "2026-12-09",
-      "source": "https://www.sec.gov/Archives/edgar/data/2093536/000119312526492185/0001193125-26-492185-index.htm"
+      "source": "https://www.sec.gov/Archives/edgar/data/2093536/000119312526492185/0001193125-26-492185-index.htm",
+      "description": "Software company providing financial planning and analysis software."
     },
     {
       "name": "LIBERTYSTREAM INFRASTRUCTURE PARTNERS INC.",
@@ -620,7 +640,8 @@
       "confidence": 92,
       "signal": "F-1 amended",
       "date": "2026-12-09",
-      "source": "https://www.sec.gov/Archives/edgar/data/2070237/000121390026128116/0001213900-26-128116-index.htm"
+      "source": "https://www.sec.gov/Archives/edgar/data/2070237/000121390026128116/0001213900-26-128116-index.htm",
+      "description": "Cybersecurity startup offering AI-driven threat detection."
     },
     {
       "name": "LIBERTYSTREAM INFRASTRUCTURE PARTNERS INC.",
@@ -679,7 +700,8 @@
       "confidence": 90,
       "signal": "S-1 filed with SEC",
       "date": "2026-12-08",
-      "source": "https://www.sec.gov/Archives/edgar/data/1840102/000152013826000561/0001520138-26-000561-index.htm"
+      "source": "https://www.sec.gov/Archives/edgar/data/1840102/000152013826000561/0001520138-26-000561-index.htm",
+      "description": "Data science firm delivering AI-driven marketing insights."
     },
     {
       "name": "TFI International Inc.",
@@ -698,7 +720,8 @@
       "confidence": 90,
       "signal": "S-1 filed with SEC",
       "date": "2026-12-08",
-      "source": "https://www.sec.gov/Archives/edgar/data/2093536/000095010326019018/0000950103-26-019018-index.htm"
+      "source": "https://www.sec.gov/Archives/edgar/data/2093536/000095010326019018/0000950103-26-019018-index.htm",
+      "description": "Software company providing financial planning and analysis software."
     },
     {
       "name": "Soluna Holdings, Inc",
@@ -817,7 +840,8 @@
       "confidence": 92,
       "signal": "F-1 amended",
       "date": "2026-12-04",
-      "source": "https://www.sec.gov/Archives/edgar/data/2136246/000121390026126787/0001213900-26-126787-index.htm"
+      "source": "https://www.sec.gov/Archives/edgar/data/2136246/000121390026126787/0001213900-26-126787-index.htm",
+      "description": "Software development firm building enterprise applications."
     },
     {
       "name": "GeoVax Labs, Inc.",
@@ -856,27 +880,8 @@
       "confidence": 92,
       "signal": "S-1 amended",
       "date": "2026-12-03",
-      "source": "https://www.sec.gov/Archives/edgar/data/2032545/000149315226055226/0001493152-26-055226-index.htm"
-    },
-    {
-      "name": "Encore Medical, Inc.",
-      "cik": "0001838003",
-      "status": "filed",
-      "confidence": 92,
-      "signal": "S-1 amended",
-      "date": "2026-12-03",
-      "source": "https://www.sec.gov/Archives/edgar/data/1838003/000110465926134394/0001104659-26-134394-index.htm",
-      "description": "Medical device manufacturer specializing in orthopedic implants."
-    },
-    {
-      "name": "Alaska Silver Corp.",
-      "cik": "0001893899",
-      "status": "filed",
-      "confidence": 90,
-      "signal": "S-1 filed with SEC",
-      "date": "2026-12-03",
-      "source": "https://www.sec.gov/Archives/edgar/data/1893899/000110465926134365/0001104659-26-134365-index.htm",
-      "description": "Silver mining company exploring Alaska deposits."
+      "source": "https://www.sec.gov/Archives/edgar/data/2032545/000149315226055226/0001493152-26-055226-index.htm",
+      "description": "Consulting firm providing business strategy and technology solutions."
     }
   ]
 }
