@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T18:45:54.680Z",
+  "updated": "2026-12-18T23:31:38.172Z",
   "summary": "",
   "companies": [
     {
@@ -7,9 +7,9 @@
       "cik": null,
       "status": "rumored",
       "confidence": 35,
-      "signal": "Plaid May Pursue IPO as Early as Q1 2027 at $15 Billion Valuation, Report Says - Wisevoter",
-      "date": "2026-12-11",
-      "source": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8yLXZnTVpyZzUwRHhOWXpPcEp4TklxX0M4R3MtTDMyRjZPMkI1ZWh5UFh2YWpkMHR4eDBhRk1BYmhSNnNZZk9xUHA0cVdLbURaN1d6R0NlXy10QmFScHJkdGpNRHBNUVc0YnVQZkdYZnhhTVZ3Znc?oc=5",
+      "signal": "Plaid Reportedly Hires IPO Banks | Eyes $15B+ Valuation, WSJ Says - Howl.Link",
+      "date": "2026-12-12",
+      "source": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE15YmFzdS1uSFd3TlhNeE5URDZ3RTFZdW5jXzAtWUtDTXVaV3g5bnFSQklLQmZzSE91UXEw?oc=5",
       "firstSeen": "2026-12-11"
     },
     {
@@ -17,7 +17,7 @@
       "cik": null,
       "status": "rumored",
       "confidence": 35,
-      "signal": "Ride-Hailing App InDrive Eyes New York IPO as Early as 2027 - Bloomberg.com",
+      "signal": "Ride-Hailing App InDrive Eyes New York IPO as Early as 2027 - Bloomberg",
       "date": "2026-12-10",
       "source": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNRG9GVmVLaXo4RDZGemVqeEY2c2hfdXNxTUtRcGJUMmdsY2dZS1NTSk1oR1pEN1RvNVFyZUVBWEczdGhBemxublNvRV9WTHlCQXFJX1lWakNxSEd4Mm9rNW93aXE2VUxBeEJER083U3U1MDctOHdNT2hRZFphZkxnbU9sdVhyM1g4ZEFqLUhHU0NpRURGMVZiMC0tcXRraHEtSjNZOE0wWFhsUlhtbUNz?oc=5",
       "firstSeen": "2026-12-11"
@@ -47,9 +47,9 @@
       "cik": null,
       "status": "rumored",
       "confidence": 35,
-      "signal": "OpenAI tells employees it must ‘lean into the pressures’ of being public company - CNBC",
-      "date": "2026-12-04",
-      "source": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPOXpuV0lKaThFQlVfZnhQZ255LXB2NlJMVm1OdnRiUzBtc2R5Z3FYOVoyeFd5MTdIYXZLeGRxSE4wSGl6UzdaSlR6a3NMbW5obHlKQUVvbmo1c1VJUFc3c1NsOUV2RGJjOVNWVkRaeGJuOG0xNzNaamFTYUpLVUlkOUVIejRzenc2bTNSNEVVWDlHU09KYmNQd2dDMS1xcV9yWDdIdlA5Zk95b3E5TFJvand4ei1FZ9IBuwFBVV95cUxQVHJNTHVVN09DYnVnY2hnMm0zWllpWFVjb1dfLXE3R1Z5YWFNbTVjTTE1Y0xXajRjd0VBQU1oVFQzSkVwa3pmTUdYdmZwSHl2UVNIT2taWXpDcXdGNnhwbFZkejA5em8tTzdGYzlhMWVBNGhGWFB3OUs3a2FIaHhQdXBVQWJWTUVIVlBhOS1xdFM4cWU1TWI1WC0xeTJRQUlfYUk0NERSNElBa3NLUGtkbVlQMHo5WGIyT3BB?oc=5",
+      "signal": "OpenAI Missed Its November Revenue Targets: What That Means for Its IPO - Memeburn",
+      "date": "2026-12-12",
+      "source": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBIcGszdkpGbHZSRzRyWWdKMzZaX01zbEgtVHU4djlYZjJOOGFIUUtzcFNkOEF2dmY4cWkybTlhckVPRU1fWXd2bjhUZzZWZjFWR29HZFBKdTVZZ0V0RHNQSQ?oc=5",
       "firstSeen": "2026-12-04"
     },
     {
@@ -133,14 +133,23 @@
       "firstSeen": "2026-11-19"
     },
     {
+      "name": "VNG",
+      "cik": null,
+      "status": "rumored",
+      "confidence": 35,
+      "signal": "VNG Weighs US IPO As Vietnam’s Climate Tech Funding Slumps - Vietcetera",
+      "date": "2026-11-19",
+      "source": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOQXRJaDAxTHhjT1NaeDRaOC16dGxVY0xKSUY1Z1ZTLXNfeUFuakNBaXQxeDNsUWFJMVdxZmRDMWREX2tvNTZLN2E2TlB0ckZCOWFGeUlVVlBsSFlPZDlFdlQzSS1ocjlQbGNQR2h6RjVza3hIX21xeWdsSlpXRmVUdWFOM3JPR0k2WHpr0gGQAUFVX3lxTE9ad0wwS3Y5eUMwc0VFOVhpMV9MckpLektIVy1NVERud25VNEhjVGZ4dC1ORXZTb2h2clJQMVVaX0hzcFcwdWwxOWxUSFUxT2JCWXFTUGRzUGFzQWlDcUJGMS12R3A1OGhnWFFtWmVTNEVLcTQ0SVhwYzFkZU5Sd2J5WFA4aWhsaDV3UFJfTWtLZQ?oc=5",
+      "firstSeen": "2026-11-19"
+    },
+    {
       "name": "Neo Aeronautics, Inc.",
       "cik": "0002036444",
       "status": "filed",
       "confidence": 92,
       "signal": "S-1 amended",
       "date": "2026-12-18",
-      "source": "https://www.sec.gov/Archives/edgar/data/2036444/000121390026130806/0001213900-26-130806-index.htm",
-      "description": "Develops autonomous aircraft for cargo and logistics"
+      "source": "https://www.sec.gov/Archives/edgar/data/2036444/000121390026130806/0001213900-26-130806-index.htm"
     },
     {
       "name": "Gold Stone Technical Inc.",
@@ -158,8 +167,88 @@
       "confidence": 90,
       "signal": "F-1 filed (foreign issuer)",
       "date": "2026-12-18",
-      "source": "https://www.sec.gov/Archives/edgar/data/1871923/000119312526502935/0001193125-26-502935-index.htm",
-      "description": "Develops small-molecule oncology therapeutics"
+      "source": "https://www.sec.gov/Archives/edgar/data/1871923/000119312526502935/0001193125-26-502935-index.htm"
+    },
+    {
+      "name": "Biodexa Pharmaceuticals Plc",
+      "cik": "0001643918",
+      "status": "filed",
+      "confidence": 92,
+      "signal": "F-1 amended",
+      "date": "2026-12-18",
+      "source": "https://www.sec.gov/Archives/edgar/data/1643918/000121465926015626/0001214659-26-015626-index.htm"
+    },
+    {
+      "name": "CoVolt Power, Inc.",
+      "cik": "0002131613",
+      "status": "filed",
+      "confidence": 92,
+      "signal": "S-1 amended",
+      "date": "2026-12-18",
+      "source": "https://www.sec.gov/Archives/edgar/data/2131613/000119312526503441/0001193125-26-503441-index.htm"
+    },
+    {
+      "name": "ELT Design Holdings Ltd",
+      "cik": "0002088223",
+      "status": "filed",
+      "confidence": 92,
+      "signal": "S-1 amended",
+      "date": "2026-12-18",
+      "source": "https://www.sec.gov/Archives/edgar/data/2088223/000208822326000006/0002088223-26-000006-index.htm"
+    },
+    {
+      "name": "Aimei Health Technology II Co., Ltd.",
+      "cik": "0002045931",
+      "status": "filed",
+      "confidence": 92,
+      "signal": "S-1 amended",
+      "date": "2026-12-18",
+      "source": "https://www.sec.gov/Archives/edgar/data/2045931/000192998026000653/0001929980-26-000653-index.htm"
+    },
+    {
+      "name": "Neksai Inc.",
+      "cik": "0002116411",
+      "status": "filed",
+      "confidence": 90,
+      "signal": "S-1 filed with SEC",
+      "date": "2026-12-18",
+      "source": "https://www.sec.gov/Archives/edgar/data/2116411/000182912626013617/0001829126-26-013617-index.htm"
+    },
+    {
+      "name": "Diagonal Therapeutics, Inc.",
+      "cik": "0002153984",
+      "status": "filed",
+      "confidence": 90,
+      "signal": "S-1 filed with SEC",
+      "date": "2026-12-18",
+      "source": "https://www.sec.gov/Archives/edgar/data/2153984/000119312526503343/0001193125-26-503343-index.htm"
+    },
+    {
+      "name": "EON Resources Inc.",
+      "cik": "0001842556",
+      "status": "filed",
+      "confidence": 92,
+      "signal": "S-1 amended",
+      "date": "2026-12-18",
+      "source": "https://www.sec.gov/Archives/edgar/data/1842556/000121390026130866/0001213900-26-130866-index.htm"
+    },
+    {
+      "name": "Londonla Inc.",
+      "cik": "0002146369",
+      "status": "filed",
+      "confidence": 92,
+      "signal": "S-1 amended",
+      "date": "2026-12-18",
+      "source": "https://www.sec.gov/Archives/edgar/data/2146369/000147793226007620/0001477932-26-007620-index.htm"
+    },
+    {
+      "name": "Meey Global Corp",
+      "cik": "0002134106",
+      "status": "filed",
+      "confidence": 92,
+      "signal": "F-1 amended",
+      "date": "2026-12-18",
+      "source": "https://www.sec.gov/Archives/edgar/data/2134106/000121390026131001/0001213900-26-131001-index.htm"
     },
     {
       "name": "Our Bond, Inc.",
@@ -177,8 +266,7 @@
       "confidence": 90,
       "signal": "S-1 filed with SEC",
       "date": "2026-12-17",
-      "source": "https://www.sec.gov/Archives/edgar/data/1569744/000149315226057132/0001493152-26-057132-index.htm",
-      "description": "Operates direct-to-consumer e-commerce marketplace"
+      "source": "https://www.sec.gov/Archives/edgar/data/1569744/000149315226057132/0001493152-26-057132-index.htm"
     },
     {
       "name": "Mobile-health Network Solutions",
@@ -187,8 +275,7 @@
       "confidence": 90,
       "signal": "F-1 filed (foreign issuer)",
       "date": "2026-12-17",
-      "source": "https://www.sec.gov/Archives/edgar/data/1976695/000149315226057175/0001493152-26-057175-index.htm",
-      "description": "Provides mobile telehealth and remote patient monitoring solutions"
+      "source": "https://www.sec.gov/Archives/edgar/data/1976695/000149315226057175/0001493152-26-057175-index.htm"
     },
     {
       "name": "POMDOCTOR Ltd",
@@ -215,8 +302,7 @@
       "confidence": 98,
       "signal": "Exchange registration, listing imminent",
       "date": "2026-12-17",
-      "source": "https://www.sec.gov/Archives/edgar/data/2160342/000110465926138126/0001104659-26-138126-index.htm",
-      "description": "SPAC targeting biotech and life sciences investments"
+      "source": "https://www.sec.gov/Archives/edgar/data/2160342/000110465926138126/0001104659-26-138126-index.htm"
     },
     {
       "name": "Aupenheim Holdings Inc.",
@@ -234,8 +320,7 @@
       "confidence": 90,
       "signal": "S-1 filed with SEC",
       "date": "2026-12-17",
-      "source": "https://www.sec.gov/Archives/edgar/data/1096296/000153949726003359/0001539497-26-003359-index.htm",
-      "description": "Mineral exploration and mining of rare earth elements"
+      "source": "https://www.sec.gov/Archives/edgar/data/1096296/000153949726003359/0001539497-26-003359-index.htm"
     },
     {
       "name": "Blue Laser Fusion, Inc.",
@@ -253,8 +338,7 @@
       "confidence": 90,
       "signal": "S-1 filed with SEC",
       "date": "2026-12-17",
-      "source": "https://www.sec.gov/Archives/edgar/data/1787297/000119312526501706/0001193125-26-501706-index.htm",
-      "description": "Develops epigenetic therapies for rare diseases"
+      "source": "https://www.sec.gov/Archives/edgar/data/1787297/000119312526501706/0001193125-26-501706-index.htm"
     },
     {
       "name": "Founder Group Ltd",
@@ -272,8 +356,7 @@
       "confidence": 92,
       "signal": "S-1 amended",
       "date": "2026-12-16",
-      "source": "https://www.sec.gov/Archives/edgar/data/1946563/000121390026130144/0001213900-26-130144-index.htm",
-      "description": "Develops oncology therapeutics and drug delivery systems"
+      "source": "https://www.sec.gov/Archives/edgar/data/1946563/000121390026130144/0001213900-26-130144-index.htm"
     },
     {
       "name": "AUDDIA INC.",
@@ -405,16 +488,6 @@
       "signal": "S-1 filed with SEC",
       "date": "2026-12-14",
       "source": "https://www.sec.gov/Archives/edgar/data/2152849/000152013826000577/0001520138-26-000577-index.htm"
-    },
-    {
-      "name": "Biodexa Pharmaceuticals Plc",
-      "cik": "0001643918",
-      "status": "filed",
-      "confidence": 90,
-      "signal": "F-1 filed (foreign issuer)",
-      "date": "2026-12-14",
-      "source": "https://www.sec.gov/Archives/edgar/data/1643918/000121465926015433/0001214659-26-015433-index.htm",
-      "description": "Develops targeted oncology therapeutics"
     },
     {
       "name": "UC Automotive Holdings Inc.",
@@ -796,96 +869,6 @@
       "date": "2026-12-07",
       "source": "https://www.sec.gov/Archives/edgar/data/1630212/000121390026127362/0001213900-26-127362-index.htm",
       "description": "Consulting firm specializing in organizational change."
-    },
-    {
-      "name": "ContextLogic Holdings Inc.",
-      "cik": "0002064307",
-      "status": "filed",
-      "confidence": 92,
-      "signal": "S-1 amended",
-      "date": "2026-12-07",
-      "source": "https://www.sec.gov/Archives/edgar/data/2064307/000119312526489684/0001193125-26-489684-index.htm",
-      "description": "E-commerce platform for mobile shopping."
-    },
-    {
-      "name": "Cashlin",
-      "cik": "0002155673",
-      "status": "filed",
-      "confidence": 92,
-      "signal": "S-1 amended",
-      "date": "2026-12-07",
-      "source": "https://www.sec.gov/Archives/edgar/data/2155673/000168316826009332/0001683168-26-009332-index.htm",
-      "description": "Cash management and payment solutions provider."
-    },
-    {
-      "name": "SOLV Energy, Inc.",
-      "cik": "0002065636",
-      "status": "filed",
-      "confidence": 90,
-      "signal": "S-1 filed with SEC",
-      "date": "2026-12-07",
-      "source": "https://www.sec.gov/Archives/edgar/data/2065636/000119312526488937/0001193125-26-488937-index.htm",
-      "description": "Renewable energy solutions provider"
-    },
-    {
-      "name": "ARES STRATEGIC MINING INC.",
-      "cik": "0001804792",
-      "status": "filed",
-      "confidence": 90,
-      "signal": "F-1 filed (foreign issuer)",
-      "date": "2026-12-07",
-      "source": "https://www.sec.gov/Archives/edgar/data/1804792/000121390026127370/0001213900-26-127370-index.htm",
-      "description": "Mining company focused on strategic minerals."
-    },
-    {
-      "name": "Our Bond, Inc.",
-      "cik": "0001756064",
-      "status": "priced",
-      "confidence": 99,
-      "signal": "Final prospectus filed, deal priced",
-      "date": "2026-12-07",
-      "source": "https://www.sec.gov/Archives/edgar/data/1756064/000149315226055569/0001493152-26-055569-index.htm",
-      "description": "Fintech company offering bond investment platform."
-    },
-    {
-      "name": "GeoVax Labs, Inc.",
-      "cik": "0000832489",
-      "status": "priced",
-      "confidence": 99,
-      "signal": "Final prospectus filed, deal priced",
-      "date": "2026-12-07",
-      "source": "https://www.sec.gov/Archives/edgar/data/832489/000118518526005817/0001185185-26-005817-index.htm",
-      "description": "Biotech developing next-generation vaccines."
-    },
-    {
-      "name": "AKANDA CORP.",
-      "cik": "0001888014",
-      "status": "priced",
-      "confidence": 99,
-      "signal": "Final prospectus filed, deal priced",
-      "date": "2026-12-07",
-      "source": "https://www.sec.gov/Archives/edgar/data/1888014/000121390026127410/0001213900-26-127410-index.htm",
-      "description": "Medical device company developing tinnitus treatment."
-    },
-    {
-      "name": "Card Edge Technology, Inc.",
-      "cik": "0002166322",
-      "status": "filed",
-      "confidence": 90,
-      "signal": "S-1 filed with SEC",
-      "date": "2026-12-04",
-      "source": "https://www.sec.gov/Archives/edgar/data/2166322/000118518526005793/0001185185-26-005793-index.htm",
-      "description": "Payment technology company providing card processing solutions."
-    },
-    {
-      "name": "Palomino Laboratories Inc.",
-      "cik": "0001938569",
-      "status": "filed",
-      "confidence": 90,
-      "signal": "S-1 filed with SEC",
-      "date": "2026-12-04",
-      "source": "https://www.sec.gov/Archives/edgar/data/1938569/000149315226055394/0001493152-26-055394-index.htm",
-      "description": "Biopharmaceutical company developing antibody therapeutics."
     }
   ]
 }
