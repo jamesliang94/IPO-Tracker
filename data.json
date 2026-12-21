@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T23:31:38.172Z",
+  "updated": "2026-12-21T22:01:07.702Z",
   "summary": "",
   "companies": [
     {
@@ -113,34 +113,73 @@
       "firstSeen": "2026-11-28"
     },
     {
-      "name": "Island",
-      "cik": null,
-      "status": "rumored",
-      "confidence": 15,
-      "signal": "Hiring spree, IPO ahead for unicorn Island - The Business Journals",
-      "date": "2026-11-20",
-      "source": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNQU5kUTBGUE9wOXFXU0tSSEdnRDl1MjBHMU5nU1AyQXlrZURTTmluT3hNX19FeUF4X20ydHFjUy0wOEt2VHQwY0l1WDRJNjRzUm1jQ1dwTGswTXI4dGNLN0NPSHRJaVBuLXFzcHRMOUpweEU3Nld2SXZnWU81SlFqNUVLVVdvSmR2SFJtZlRZQQ?oc=5",
-      "firstSeen": "2026-11-20"
+      "name": "Talyxor Corp",
+      "cik": "0002150122",
+      "status": "filed",
+      "confidence": 92,
+      "signal": "S-1 amended",
+      "date": "2026-12-21",
+      "source": "https://www.sec.gov/Archives/edgar/data/2150122/000215012226000006/0002150122-26-000006-index.htm",
+      "description": "Biotech developing cardiac regenerative therapies"
     },
     {
-      "name": "Anthropic",
-      "cik": null,
-      "status": "rumored",
-      "confidence": 35,
-      "signal": "[News] Anthropic Raises Record US$81B in IPO at US$1.5T Valuation; Moonshot, DeepSeek Eye Listings - TrendForce",
-      "date": "2026-11-19",
-      "source": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPVFdtYzFMMGlhMGctaFFRTDZsSC12X3lWQ0FCMkxOcW1yM0xBYldUZnA3WnJfd0VoLWttcVA4blU1RHdwZGFsMGRuUURVQmx1YXZ5am8yVGtrREJsWjRlaVVxblFRaXgya25LLVprSmFEcWJIRndnUVdYRG5FLVN6U3pqZ2J6MWo2TjRPa01uYjA2cHRFazNYUkxvQllVLWpQWThneUZCcV9PcElCLVpCQUVmTVdWR0dwWW5ZdzBkck1BVHE0TGxDU09jOEg1UDFNMnc?oc=5",
-      "firstSeen": "2026-11-19"
+      "name": "PLATINUM GROUP METALS LTD",
+      "cik": "0001095052",
+      "status": "filed",
+      "confidence": 90,
+      "signal": "F-1 filed (foreign issuer)",
+      "date": "2026-12-21",
+      "source": "https://www.sec.gov/Archives/edgar/data/1095052/000106299326006633/0001062993-26-006633-index.htm",
+      "description": "Mining company extracting platinum group metals"
     },
     {
-      "name": "VNG",
-      "cik": null,
-      "status": "rumored",
-      "confidence": 35,
-      "signal": "VNG Weighs US IPO As Vietnam’s Climate Tech Funding Slumps - Vietcetera",
-      "date": "2026-11-19",
-      "source": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOQXRJaDAxTHhjT1NaeDRaOC16dGxVY0xKSUY1Z1ZTLXNfeUFuakNBaXQxeDNsUWFJMVdxZmRDMWREX2tvNTZLN2E2TlB0ckZCOWFGeUlVVlBsSFlPZDlFdlQzSS1ocjlQbGNQR2h6RjVza3hIX21xeWdsSlpXRmVUdWFOM3JPR0k2WHpr0gGQAUFVX3lxTE9ad0wwS3Y5eUMwc0VFOVhpMV9MckpLektIVy1NVERud25VNEhjVGZ4dC1ORXZTb2h2clJQMVVaX0hzcFcwdWwxOWxUSFUxT2JCWXFTUGRzUGFzQWlDcUJGMS12R3A1OGhnWFFtWmVTNEVLcTQ0SVhwYzFkZU5Sd2J5WFA4aWhsaDV3UFJfTWtLZQ?oc=5",
-      "firstSeen": "2026-11-19"
+      "name": "Brookfield Infrastructure Partners Inc.",
+      "cik": "0002155396",
+      "status": "filed",
+      "confidence": 90,
+      "signal": "F-1 filed (foreign issuer)",
+      "date": "2026-12-21",
+      "source": "https://www.sec.gov/Archives/edgar/data/2155396/000110465926139596/0001104659-26-139596-index.htm",
+      "description": "Infrastructure investment firm managing global assets"
+    },
+    {
+      "name": "Brookfield Infrastructure Finance ULC",
+      "cik": "0001861662",
+      "status": "filed",
+      "confidence": 90,
+      "signal": "F-1 filed (foreign issuer)",
+      "date": "2026-12-21",
+      "source": "https://www.sec.gov/Archives/edgar/data/1861662/000110465926139596/0001104659-26-139596-index.htm",
+      "description": "Infrastructure financing company providing debt solutions"
+    },
+    {
+      "name": "Brookfield Infrastructure Holdings (Canada) Inc.",
+      "cik": "0001861661",
+      "status": "filed",
+      "confidence": 90,
+      "signal": "F-1 filed (foreign issuer)",
+      "date": "2026-12-21",
+      "source": "https://www.sec.gov/Archives/edgar/data/1861661/000110465926139596/0001104659-26-139596-index.htm",
+      "description": "Holding company for Brookfield infrastructure assets"
+    },
+    {
+      "name": "BIPC Holdings Inc.",
+      "cik": "0001861649",
+      "status": "filed",
+      "confidence": 90,
+      "signal": "F-1 filed (foreign issuer)",
+      "date": "2026-12-21",
+      "source": "https://www.sec.gov/Archives/edgar/data/1861649/000110465926139596/0001104659-26-139596-index.htm"
+    },
+    {
+      "name": "DAVIS COMMODITIES Ltd",
+      "cik": "0001949478",
+      "status": "filed",
+      "confidence": 90,
+      "signal": "F-1 filed (foreign issuer)",
+      "date": "2026-12-21",
+      "source": "https://www.sec.gov/Archives/edgar/data/1949478/000168316826009695/0001683168-26-009695-index.htm",
+      "description": "Commodity trading firm specializing in metals"
     },
     {
       "name": "Neo Aeronautics, Inc.",
@@ -149,7 +188,8 @@
       "confidence": 92,
       "signal": "S-1 amended",
       "date": "2026-12-18",
-      "source": "https://www.sec.gov/Archives/edgar/data/2036444/000121390026130806/0001213900-26-130806-index.htm"
+      "source": "https://www.sec.gov/Archives/edgar/data/2036444/000121390026130806/0001213900-26-130806-index.htm",
+      "description": "Aerospace firm developing electric aircraft"
     },
     {
       "name": "Gold Stone Technical Inc.",
@@ -167,7 +207,8 @@
       "confidence": 90,
       "signal": "F-1 filed (foreign issuer)",
       "date": "2026-12-18",
-      "source": "https://www.sec.gov/Archives/edgar/data/1871923/000119312526502935/0001193125-26-502935-index.htm"
+      "source": "https://www.sec.gov/Archives/edgar/data/1871923/000119312526502935/0001193125-26-502935-index.htm",
+      "description": "Biopharma developing oncology therapeutics"
     },
     {
       "name": "Biodexa Pharmaceuticals Plc",
@@ -176,7 +217,8 @@
       "confidence": 92,
       "signal": "F-1 amended",
       "date": "2026-12-18",
-      "source": "https://www.sec.gov/Archives/edgar/data/1643918/000121465926015626/0001214659-26-015626-index.htm"
+      "source": "https://www.sec.gov/Archives/edgar/data/1643918/000121465926015626/0001214659-26-015626-index.htm",
+      "description": "Biotech developing oncology and immunology drugs"
     },
     {
       "name": "CoVolt Power, Inc.",
@@ -185,7 +227,8 @@
       "confidence": 92,
       "signal": "S-1 amended",
       "date": "2026-12-18",
-      "source": "https://www.sec.gov/Archives/edgar/data/2131613/000119312526503441/0001193125-26-503441-index.htm"
+      "source": "https://www.sec.gov/Archives/edgar/data/2131613/000119312526503441/0001193125-26-503441-index.htm",
+      "description": "Power electronics manufacturer for renewable energy"
     },
     {
       "name": "ELT Design Holdings Ltd",
@@ -194,7 +237,8 @@
       "confidence": 92,
       "signal": "S-1 amended",
       "date": "2026-12-18",
-      "source": "https://www.sec.gov/Archives/edgar/data/2088223/000208822326000006/0002088223-26-000006-index.htm"
+      "source": "https://www.sec.gov/Archives/edgar/data/2088223/000208822326000006/0002088223-26-000006-index.htm",
+      "description": "Design and engineering firm for industrial equipment"
     },
     {
       "name": "Aimei Health Technology II Co., Ltd.",
@@ -212,7 +256,8 @@
       "confidence": 90,
       "signal": "S-1 filed with SEC",
       "date": "2026-12-18",
-      "source": "https://www.sec.gov/Archives/edgar/data/2116411/000182912626013617/0001829126-26-013617-index.htm"
+      "source": "https://www.sec.gov/Archives/edgar/data/2116411/000182912626013617/0001829126-26-013617-index.htm",
+      "description": "Biotech developing neurodegenerative disease therapies"
     },
     {
       "name": "Diagonal Therapeutics, Inc.",
@@ -221,7 +266,8 @@
       "confidence": 90,
       "signal": "S-1 filed with SEC",
       "date": "2026-12-18",
-      "source": "https://www.sec.gov/Archives/edgar/data/2153984/000119312526503343/0001193125-26-503343-index.htm"
+      "source": "https://www.sec.gov/Archives/edgar/data/2153984/000119312526503343/0001193125-26-503343-index.htm",
+      "description": "Biotech developing oncology therapeutics"
     },
     {
       "name": "EON Resources Inc.",
@@ -230,7 +276,8 @@
       "confidence": 92,
       "signal": "S-1 amended",
       "date": "2026-12-18",
-      "source": "https://www.sec.gov/Archives/edgar/data/1842556/000121390026130866/0001213900-26-130866-index.htm"
+      "source": "https://www.sec.gov/Archives/edgar/data/1842556/000121390026130866/0001213900-26-130866-index.htm",
+      "description": "Mining company extracting copper and other metals"
     },
     {
       "name": "Londonla Inc.",
@@ -248,7 +295,37 @@
       "confidence": 92,
       "signal": "F-1 amended",
       "date": "2026-12-18",
-      "source": "https://www.sec.gov/Archives/edgar/data/2134106/000121390026131001/0001213900-26-131001-index.htm"
+      "source": "https://www.sec.gov/Archives/edgar/data/2134106/000121390026131001/0001213900-26-131001-index.htm",
+      "description": "Digital marketing and e-commerce platform"
+    },
+    {
+      "name": "Fairmount Biotech Opportunities Corp.",
+      "cik": "0002160342",
+      "status": "priced",
+      "confidence": 99,
+      "signal": "Final prospectus filed, deal priced",
+      "date": "2026-12-18",
+      "source": "https://www.sec.gov/Archives/edgar/data/2160342/000110465926139253/0001104659-26-139253-index.htm",
+      "description": "Biotech SPAC investing in life sciences"
+    },
+    {
+      "name": "Quantum Space, Inc.",
+      "cik": "0002145371",
+      "status": "filed",
+      "confidence": 90,
+      "signal": "S-1 filed with SEC",
+      "date": "2026-12-18",
+      "source": "https://www.sec.gov/Archives/edgar/data/2145371/000121390026131070/0001213900-26-131070-index.htm",
+      "description": "Space tech company developing satellite solutions"
+    },
+    {
+      "name": "Aura Consolidated Group, Inc.",
+      "cik": "0002055301",
+      "status": "filed",
+      "confidence": 92,
+      "signal": "S-1 amended",
+      "date": "2026-12-18",
+      "source": "https://www.sec.gov/Archives/edgar/data/2055301/000162828026080508/0001628280-26-080508-index.htm"
     },
     {
       "name": "Our Bond, Inc.",
@@ -266,7 +343,8 @@
       "confidence": 90,
       "signal": "S-1 filed with SEC",
       "date": "2026-12-17",
-      "source": "https://www.sec.gov/Archives/edgar/data/1569744/000149315226057132/0001493152-26-057132-index.htm"
+      "source": "https://www.sec.gov/Archives/edgar/data/1569744/000149315226057132/0001493152-26-057132-index.htm",
+      "description": "Direct-to-consumer e-commerce platform"
     },
     {
       "name": "Mobile-health Network Solutions",
@@ -275,7 +353,8 @@
       "confidence": 90,
       "signal": "F-1 filed (foreign issuer)",
       "date": "2026-12-17",
-      "source": "https://www.sec.gov/Archives/edgar/data/1976695/000149315226057175/0001493152-26-057175-index.htm"
+      "source": "https://www.sec.gov/Archives/edgar/data/1976695/000149315226057175/0001493152-26-057175-index.htm",
+      "description": "Mobile health solutions provider for healthcare"
     },
     {
       "name": "POMDOCTOR Ltd",
@@ -284,7 +363,8 @@
       "confidence": 90,
       "signal": "F-1 filed (foreign issuer)",
       "date": "2026-12-17",
-      "source": "https://www.sec.gov/Archives/edgar/data/1877971/000121390026130216/0001213900-26-130216-index.htm"
+      "source": "https://www.sec.gov/Archives/edgar/data/1877971/000121390026130216/0001213900-26-130216-index.htm",
+      "description": "Medical device company producing orthopedic implants"
     },
     {
       "name": "Nexalin Technology, Inc.",
@@ -294,15 +374,6 @@
       "signal": "Final prospectus filed, deal priced",
       "date": "2026-12-17",
       "source": "https://www.sec.gov/Archives/edgar/data/1527352/000182912626013539/0001829126-26-013539-index.htm"
-    },
-    {
-      "name": "Fairmount Biotech Opportunities Corp.",
-      "cik": "0002160342",
-      "status": "priced",
-      "confidence": 98,
-      "signal": "Exchange registration, listing imminent",
-      "date": "2026-12-17",
-      "source": "https://www.sec.gov/Archives/edgar/data/2160342/000110465926138126/0001104659-26-138126-index.htm"
     },
     {
       "name": "Aupenheim Holdings Inc.",
@@ -320,7 +391,8 @@
       "confidence": 90,
       "signal": "S-1 filed with SEC",
       "date": "2026-12-17",
-      "source": "https://www.sec.gov/Archives/edgar/data/1096296/000153949726003359/0001539497-26-003359-index.htm"
+      "source": "https://www.sec.gov/Archives/edgar/data/1096296/000153949726003359/0001539497-26-003359-index.htm",
+      "description": "Mining company extracting rare earth minerals"
     },
     {
       "name": "Blue Laser Fusion, Inc.",
@@ -329,7 +401,8 @@
       "confidence": 92,
       "signal": "S-1 amended",
       "date": "2026-12-17",
-      "source": "https://www.sec.gov/Archives/edgar/data/1938570/000119312526501786/0001193125-26-501786-index.htm"
+      "source": "https://www.sec.gov/Archives/edgar/data/1938570/000119312526501786/0001193125-26-501786-index.htm",
+      "description": "Laser technology company developing fusion solutions"
     },
     {
       "name": "Remix Therapeutics, Inc.",
@@ -338,7 +411,8 @@
       "confidence": 90,
       "signal": "S-1 filed with SEC",
       "date": "2026-12-17",
-      "source": "https://www.sec.gov/Archives/edgar/data/1787297/000119312526501706/0001193125-26-501706-index.htm"
+      "source": "https://www.sec.gov/Archives/edgar/data/1787297/000119312526501706/0001193125-26-501706-index.htm",
+      "description": "Biotech developing epigenetic therapeutics"
     },
     {
       "name": "Founder Group Ltd",
@@ -356,7 +430,8 @@
       "confidence": 92,
       "signal": "S-1 amended",
       "date": "2026-12-16",
-      "source": "https://www.sec.gov/Archives/edgar/data/1946563/000121390026130144/0001213900-26-130144-index.htm"
+      "source": "https://www.sec.gov/Archives/edgar/data/1946563/000121390026130144/0001213900-26-130144-index.htm",
+      "description": "Pharmaceutical company developing therapeutic drugs"
     },
     {
       "name": "AUDDIA INC.",
@@ -365,7 +440,8 @@
       "confidence": 99,
       "signal": "Final prospectus filed, deal priced",
       "date": "2026-12-16",
-      "source": "https://www.sec.gov/Archives/edgar/data/1554818/000168316826009591/0001683168-26-009591-index.htm"
+      "source": "https://www.sec.gov/Archives/edgar/data/1554818/000168316826009591/0001683168-26-009591-index.htm",
+      "description": "Medical device company producing hearing aids"
     },
     {
       "name": "American Barrick Gold Corp",
@@ -394,7 +470,8 @@
       "confidence": 90,
       "signal": "S-1 filed with SEC",
       "date": "2026-12-15",
-      "source": "https://www.sec.gov/Archives/edgar/data/1621672/000143774926039840/0001437749-26-039840-index.htm"
+      "source": "https://www.sec.gov/Archives/edgar/data/1621672/000143774926039840/0001437749-26-039840-index.htm",
+      "description": "Space tech company developing satellite propulsion"
     },
     {
       "name": "Alopexx, Inc.",
@@ -460,7 +537,7 @@
       "signal": "S-1 amended",
       "date": "2026-12-14",
       "source": "https://www.sec.gov/Archives/edgar/data/2160342/000110465926136906/0001104659-26-136906-index.htm",
-      "description": "SPAC targeting biotech and life sciences investments"
+      "description": "Biotech SPAC investing in life sciences"
     },
     {
       "name": "Earlens Corp",
@@ -525,7 +602,8 @@
       "confidence": 92,
       "signal": "S-1 amended",
       "date": "2026-12-11",
-      "source": "https://www.sec.gov/Archives/edgar/data/1554818/000168316826009456/0001683168-26-009456-index.htm"
+      "source": "https://www.sec.gov/Archives/edgar/data/1554818/000168316826009456/0001683168-26-009456-index.htm",
+      "description": "Medical device company producing hearing aids"
     },
     {
       "name": "Tailored Brands, Inc. / DE",
@@ -711,16 +789,6 @@
       "description": "Creative agency offering branding, design, and digital solutions."
     },
     {
-      "name": "SOLV Energy, Inc.",
-      "cik": "0002065636",
-      "status": "priced",
-      "confidence": 99,
-      "signal": "Final prospectus filed, deal priced",
-      "date": "2026-12-09",
-      "source": "https://www.sec.gov/Archives/edgar/data/2065636/000119312526492198/0001193125-26-492198-index.htm",
-      "description": "Renewable energy solutions provider"
-    },
-    {
       "name": "Arxis, Inc.",
       "cik": "0002093536",
       "status": "priced",
@@ -759,116 +827,6 @@
       "date": "2026-12-09",
       "source": "https://www.sec.gov/Archives/edgar/data/2097702/000121390026128123/0001213900-26-128123-index.htm",
       "description": "Energy technology solutions provider"
-    },
-    {
-      "name": "Hacker Interstellar Inc.",
-      "cik": "0002070237",
-      "status": "filed",
-      "confidence": 92,
-      "signal": "F-1 amended",
-      "date": "2026-12-09",
-      "source": "https://www.sec.gov/Archives/edgar/data/2070237/000121390026128116/0001213900-26-128116-index.htm",
-      "description": "Cybersecurity startup offering AI-driven threat detection."
-    },
-    {
-      "name": "LIBERTYSTREAM INFRASTRUCTURE PARTNERS INC.",
-      "cik": "0002107904",
-      "status": "filed",
-      "confidence": 92,
-      "signal": "S-1 amended",
-      "date": "2026-12-08",
-      "source": "https://www.sec.gov/Archives/edgar/data/2107904/000162828026077839/0001628280-26-077839-index.htm",
-      "description": "Infrastructure investment partnership"
-    },
-    {
-      "name": "Timwood Holdings Ltd",
-      "cik": "0002092291",
-      "status": "filed",
-      "confidence": 92,
-      "signal": "F-1 amended",
-      "date": "2026-12-08",
-      "source": "https://www.sec.gov/Archives/edgar/data/2092291/000118518526005845/0001185185-26-005845-index.htm",
-      "description": "Property investment holding company"
-    },
-    {
-      "name": "Stratum Holdings Corp.",
-      "cik": "0001879403",
-      "status": "filed",
-      "confidence": 90,
-      "signal": "S-1 filed with SEC",
-      "date": "2026-12-08",
-      "source": "https://www.sec.gov/Archives/edgar/data/1879403/000143774926039155/0001437749-26-039155-index.htm",
-      "description": "Private equity investment firm"
-    },
-    {
-      "name": "KUSTOM ENTERTAINMENT, INC.",
-      "cik": "0001342958",
-      "status": "filed",
-      "confidence": 90,
-      "signal": "S-1 filed with SEC",
-      "date": "2026-12-08",
-      "source": "https://www.sec.gov/Archives/edgar/data/1342958/000149315226055877/0001493152-26-055877-index.htm",
-      "description": "Entertainment and media company"
-    },
-    {
-      "name": "Nexalin Technology, Inc.",
-      "cik": "0001527352",
-      "status": "filed",
-      "confidence": 90,
-      "signal": "S-1 filed with SEC",
-      "date": "2026-12-08",
-      "source": "https://www.sec.gov/Archives/edgar/data/1527352/000182912626013243/0001829126-26-013243-index.htm",
-      "description": "Data integration and analytics platform provider"
-    },
-    {
-      "name": "SPECIFICITY, INC.",
-      "cik": "0001840102",
-      "status": "filed",
-      "confidence": 90,
-      "signal": "S-1 filed with SEC",
-      "date": "2026-12-08",
-      "source": "https://www.sec.gov/Archives/edgar/data/1840102/000152013826000561/0001520138-26-000561-index.htm",
-      "description": "Data science firm delivering AI-driven marketing insights."
-    },
-    {
-      "name": "TFI International Inc.",
-      "cik": "0001588823",
-      "status": "filed",
-      "confidence": 90,
-      "signal": "F-1 filed (foreign issuer)",
-      "date": "2026-12-08",
-      "source": "https://www.sec.gov/Archives/edgar/data/1588823/000119312526491040/0001193125-26-491040-index.htm",
-      "description": "International freight and logistics services"
-    },
-    {
-      "name": "Arxis, Inc.",
-      "cik": "0002093536",
-      "status": "filed",
-      "confidence": 90,
-      "signal": "S-1 filed with SEC",
-      "date": "2026-12-08",
-      "source": "https://www.sec.gov/Archives/edgar/data/2093536/000095010326019018/0000950103-26-019018-index.htm",
-      "description": "Software company providing financial planning and analysis software."
-    },
-    {
-      "name": "Soluna Holdings, Inc",
-      "cik": "0000064463",
-      "status": "filed",
-      "confidence": 90,
-      "signal": "S-1 filed with SEC",
-      "date": "2026-12-07",
-      "source": "https://www.sec.gov/Archives/edgar/data/64463/000149315226055705/0001493152-26-055705-index.htm",
-      "description": "Solar energy development and investment company."
-    },
-    {
-      "name": "Change Agents Corporation.",
-      "cik": "0001630212",
-      "status": "filed",
-      "confidence": 90,
-      "signal": "S-1 filed with SEC",
-      "date": "2026-12-07",
-      "source": "https://www.sec.gov/Archives/edgar/data/1630212/000121390026127362/0001213900-26-127362-index.htm",
-      "description": "Consulting firm specializing in organizational change."
     }
   ]
 }
