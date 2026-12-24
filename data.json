@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T00:09:14.170Z",
+  "updated": "2026-12-24T19:54:51.389Z",
   "summary": "",
   "companies": [
     {
@@ -37,9 +37,9 @@
       "cik": null,
       "status": "rumored",
       "confidence": 35,
-      "signal": "Ride-hailing company InDrive eyes IPO in early 2027 - The Economic Times",
-      "date": "2026-12-17",
-      "source": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNT3pfNmltTHV4SWowSkVCQ3pkRnE2SjZDeVJLY21YUzIzLVBPZVFaRWlheWRSY09Gb3VWRzBFdzhzdS1QT0twU1lMVlZZbDJGZVhId1lqTUwtSVhpNFRHWWZ3cEotdnVSVndMUGtyQmtzVW9sNEpGRG9Xb29kUGZWckRnZVlaR1F3ejVaemJDWl9KNHFDMHExQTFuV0lKM3pTTjJzUWl4SmlqbWI1cEVIRGdXLVFDMllEUDlKYW5JVElZQk1CRHVj0gHMAUFVX3lxTE0zTE1UMGVsUDJjeF9Tb3hpNEEySkRoZW1iUDJ4QVRsdDlQQURtLUY4RWZFUjBUWExMMlZSM0s4ci00b0Fyb1Z6STFoaDlCenlIVHRrOXdwWllVbW1vYTZreXYyZG4tS0dtSXVZbmxMQ0F6V2poejg4LVpiVmhjbmp6OVNhZFIxa3dxZzhJQXdhR196RVdnczAyMVk3YWpnVmJsME1sekNmVnM4RUo0VTY1LW9pd1BxaFFFMzV0Nm1zM0FQaDdIc0xWWjBxZg?oc=5",
+      "signal": "Ride-Hailing App InDrive Eyes New York IPO as Early as 2027 - Bloomberg.com",
+      "date": "2026-12-10",
+      "source": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNRG9GVmVLaXo4RDZGemVqeEY2c2hfdXNxTUtRcGJUMmdsY2dZS1NTSk1oR1pEN1RvNVFyZUVBWEczdGhBemxublNvRV9WTHlCQXFJX1lWakNxSEd4Mm9rNW93aXE2VUxBeEJER083U3U1MDctOHdNT2hRZFphZkxnbU9sdVhyM1g4ZEFqLUhHU0NpRURGMVZiMC0tcXRraHEtSjNZOE0wWFhsUlhtbUNz?oc=5",
       "firstSeen": "2026-12-11"
     },
     {
@@ -149,8 +149,7 @@
       "confidence": 90,
       "signal": "S-1 filed with SEC",
       "date": "2026-12-23",
-      "source": "https://www.sec.gov/Archives/edgar/data/2107094/000121390026132380/0001213900-26-132380-index.htm",
-      "description": "Invests in industrial real estate properties across North America."
+      "source": "https://www.sec.gov/Archives/edgar/data/2107094/000121390026132380/0001213900-26-132380-index.htm"
     },
     {
       "name": "RZ Wellness Ltd",
@@ -168,8 +167,7 @@
       "confidence": 92,
       "signal": "S-1 amended",
       "date": "2026-12-23",
-      "source": "https://www.sec.gov/Archives/edgar/data/2155673/000168316826009746/0001683168-26-009746-index.htm",
-      "description": "Provides digital banking and payment solutions."
+      "source": "https://www.sec.gov/Archives/edgar/data/2155673/000168316826009746/0001683168-26-009746-index.htm"
     },
     {
       "name": "Rubico Inc.",
@@ -187,8 +185,7 @@
       "confidence": 99,
       "signal": "Final prospectus filed, deal priced",
       "date": "2026-12-23",
-      "source": "https://www.sec.gov/Archives/edgar/data/1946563/000121390026132206/0001213900-26-132206-index.htm",
-      "description": "Develops and commercializes pharmaceutical products."
+      "source": "https://www.sec.gov/Archives/edgar/data/1946563/000121390026132206/0001213900-26-132206-index.htm"
     },
     {
       "name": "Biodexa Pharmaceuticals Plc",
@@ -197,8 +194,7 @@
       "confidence": 92,
       "signal": "F-1 amended",
       "date": "2026-12-23",
-      "source": "https://www.sec.gov/Archives/edgar/data/1643918/000121465926015772/0001214659-26-015772-index.htm",
-      "description": "Develops oncology therapeutics and diagnostics."
+      "source": "https://www.sec.gov/Archives/edgar/data/1643918/000121465926015772/0001214659-26-015772-index.htm"
     },
     {
       "name": "Fly-E Group, Inc.",
@@ -207,8 +203,7 @@
       "confidence": 92,
       "signal": "S-1 amended",
       "date": "2026-12-23",
-      "source": "https://www.sec.gov/Archives/edgar/data/1975940/000121390026132627/0001213900-26-132627-index.htm",
-      "description": "Provides e-commerce and digital marketing services."
+      "source": "https://www.sec.gov/Archives/edgar/data/1975940/000121390026132627/0001213900-26-132627-index.htm"
     },
     {
       "name": "Nauticus Robotics, Inc.",
@@ -217,8 +212,7 @@
       "confidence": 92,
       "signal": "S-1 amended",
       "date": "2026-12-23",
-      "source": "https://www.sec.gov/Archives/edgar/data/1849820/000121390026132622/0001213900-26-132622-index.htm",
-      "description": "Develops autonomous underwater robotics for marine applications."
+      "source": "https://www.sec.gov/Archives/edgar/data/1849820/000121390026132622/0001213900-26-132622-index.htm"
     },
     {
       "name": "Rafex Gold Corp.",
@@ -227,8 +221,7 @@
       "confidence": 92,
       "signal": "S-1 amended",
       "date": "2026-12-23",
-      "source": "https://www.sec.gov/Archives/edgar/data/2152921/000168316826009778/0001683168-26-009778-index.htm",
-      "description": "Explores and mines gold in Canada."
+      "source": "https://www.sec.gov/Archives/edgar/data/2152921/000168316826009778/0001683168-26-009778-index.htm"
     },
     {
       "name": "Rezera Inc.",
@@ -237,8 +230,7 @@
       "confidence": 92,
       "signal": "S-1 amended",
       "date": "2026-12-23",
-      "source": "https://www.sec.gov/Archives/edgar/data/2141583/000110465926140673/0001104659-26-140673-index.htm",
-      "description": "Provides hotel booking and management platform."
+      "source": "https://www.sec.gov/Archives/edgar/data/2141583/000110465926140673/0001104659-26-140673-index.htm"
     },
     {
       "name": "Lantern Pharma Inc.",
@@ -247,8 +239,7 @@
       "confidence": 90,
       "signal": "S-1 filed with SEC",
       "date": "2026-12-23",
-      "source": "https://www.sec.gov/Archives/edgar/data/1763950/000149315226058221/0001493152-26-058221-index.htm",
-      "description": "Develops rare disease therapeutics."
+      "source": "https://www.sec.gov/Archives/edgar/data/1763950/000149315226058221/0001493152-26-058221-index.htm"
     },
     {
       "name": "Oak Hill Bio Inc.",
@@ -257,8 +248,7 @@
       "confidence": 90,
       "signal": "S-1 filed with SEC",
       "date": "2026-12-23",
-      "source": "https://www.sec.gov/Archives/edgar/data/2118032/000119312526508731/0001193125-26-508731-index.htm",
-      "description": "Develops gene therapies for rare diseases."
+      "source": "https://www.sec.gov/Archives/edgar/data/2118032/000119312526508731/0001193125-26-508731-index.htm"
     },
     {
       "name": "SOAR AI, Inc.",
@@ -267,8 +257,7 @@
       "confidence": 90,
       "signal": "S-1 filed with SEC",
       "date": "2026-12-23",
-      "source": "https://www.sec.gov/Archives/edgar/data/1853070/000149315226058184/0001493152-26-058184-index.htm",
-      "description": "Develops AI-powered analytics for enterprises."
+      "source": "https://www.sec.gov/Archives/edgar/data/1853070/000149315226058184/0001493152-26-058184-index.htm"
     },
     {
       "name": "Onfolio Holdings, Inc",
@@ -277,8 +266,7 @@
       "confidence": 92,
       "signal": "S-1 amended",
       "date": "2026-12-23",
-      "source": "https://www.sec.gov/Archives/edgar/data/1825452/000121390026132479/0001213900-26-132479-index.htm",
-      "description": "Invests in industrial real estate properties."
+      "source": "https://www.sec.gov/Archives/edgar/data/1825452/000121390026132479/0001213900-26-132479-index.htm"
     },
     {
       "name": "Zeta Network Group",
@@ -305,8 +293,7 @@
       "confidence": 90,
       "signal": "F-1 filed (foreign issuer)",
       "date": "2026-12-23",
-      "source": "https://www.sec.gov/Archives/edgar/data/2151855/000121390026132543/0001213900-26-132543-index.htm",
-      "description": "Provides cloud-based warehouse management solutions."
+      "source": "https://www.sec.gov/Archives/edgar/data/2151855/000121390026132543/0001213900-26-132543-index.htm"
     },
     {
       "name": "Decent Holding Inc.",
@@ -324,8 +311,7 @@
       "confidence": 92,
       "signal": "S-1 amended",
       "date": "2026-12-22",
-      "source": "https://www.sec.gov/Archives/edgar/data/2016221/000121390026131647/0001213900-26-131647-index.htm",
-      "description": "Operates online grocery delivery services."
+      "source": "https://www.sec.gov/Archives/edgar/data/2016221/000121390026131647/0001213900-26-131647-index.htm"
     },
     {
       "name": "Talawar Tx Inc.",
@@ -352,8 +338,7 @@
       "confidence": 90,
       "signal": "F-1 filed (foreign issuer)",
       "date": "2026-12-22",
-      "source": "https://www.sec.gov/Archives/edgar/data/1666175/000110465926139952/0001104659-26-139952-index.htm",
-      "description": "Provides electricity and natural gas services."
+      "source": "https://www.sec.gov/Archives/edgar/data/1666175/000110465926139952/0001104659-26-139952-index.htm"
     },
     {
       "name": "KiNRG, Inc.",
@@ -362,8 +347,7 @@
       "confidence": 92,
       "signal": "S-1 amended",
       "date": "2026-12-22",
-      "source": "https://www.sec.gov/Archives/edgar/data/95572/000121390026132077/0001213900-26-132077-index.htm",
-      "description": "Develops and operates renewable energy projects."
+      "source": "https://www.sec.gov/Archives/edgar/data/95572/000121390026132077/0001213900-26-132077-index.htm"
     },
     {
       "name": "EvoAir Holdings Inc.",
@@ -372,8 +356,7 @@
       "confidence": 92,
       "signal": "S-1 amended",
       "date": "2026-12-22",
-      "source": "https://www.sec.gov/Archives/edgar/data/1700844/000149315226057960/0001493152-26-057960-index.htm",
-      "description": "Operates airline and travel services."
+      "source": "https://www.sec.gov/Archives/edgar/data/1700844/000149315226057960/0001493152-26-057960-index.htm"
     },
     {
       "name": "CloudDepots Holdings Inc.",
@@ -391,8 +374,7 @@
       "confidence": 92,
       "signal": "S-1 amended",
       "date": "2026-12-22",
-      "source": "https://www.sec.gov/Archives/edgar/data/1563568/000143774926040591/0001437749-26-040591-index.htm",
-      "description": "Develops AI solutions for business automation."
+      "source": "https://www.sec.gov/Archives/edgar/data/1563568/000143774926040591/0001437749-26-040591-index.htm"
     },
     {
       "name": "Endovia Health Sciences, Inc.",
@@ -401,8 +383,7 @@
       "confidence": 90,
       "signal": "S-1 filed with SEC",
       "date": "2026-12-22",
-      "source": "https://www.sec.gov/Archives/edgar/data/1553788/000173112226001541/0001731122-26-001541-index.htm",
-      "description": "Develops therapies for rare genetic disorders."
+      "source": "https://www.sec.gov/Archives/edgar/data/1553788/000173112226001541/0001731122-26-001541-index.htm"
     },
     {
       "name": "Forest One Network Enterprise Sdn. Bhd.",
@@ -411,8 +392,7 @@
       "confidence": 90,
       "signal": "F-1 filed (foreign issuer)",
       "date": "2026-12-22",
-      "source": "https://www.sec.gov/Archives/edgar/data/2110730/000153949726003407/0001539497-26-003407-index.htm",
-      "description": "Manages sustainable forest resources in Malaysia."
+      "source": "https://www.sec.gov/Archives/edgar/data/2110730/000153949726003407/0001539497-26-003407-index.htm"
     },
     {
       "name": "FF Global Holdings Ltd",
@@ -430,8 +410,7 @@
       "confidence": 92,
       "signal": "F-1 amended",
       "date": "2026-12-22",
-      "source": "https://www.sec.gov/Archives/edgar/data/2097702/000121390026131961/0001213900-26-131961-index.htm",
-      "description": "Develops energy storage and management solutions."
+      "source": "https://www.sec.gov/Archives/edgar/data/2097702/000121390026131961/0001213900-26-131961-index.htm"
     },
     {
       "name": "Modern Mining Technology Corp.",
@@ -440,8 +419,7 @@
       "confidence": 90,
       "signal": "F-1 filed (foreign issuer)",
       "date": "2026-12-22",
-      "source": "https://www.sec.gov/Archives/edgar/data/1898722/000121390026131957/0001213900-26-131957-index.htm",
-      "description": "Provides technology solutions for mining operations."
+      "source": "https://www.sec.gov/Archives/edgar/data/1898722/000121390026131957/0001213900-26-131957-index.htm"
     },
     {
       "name": "Talyxor Corp",
@@ -676,16 +654,6 @@
       "description": "Digital marketing and e-commerce platform"
     },
     {
-      "name": "Fairmount Biotech Opportunities Corp.",
-      "cik": "0002160342",
-      "status": "priced",
-      "confidence": 99,
-      "signal": "Final prospectus filed, deal priced",
-      "date": "2026-12-18",
-      "source": "https://www.sec.gov/Archives/edgar/data/2160342/000110465926139253/0001104659-26-139253-index.htm",
-      "description": "Biotech focused on oncology therapeutics"
-    },
-    {
       "name": "Quantum Space, Inc.",
       "cik": "0002145371",
       "status": "filed",
@@ -712,7 +680,8 @@
       "confidence": 92,
       "signal": "S-1 amended",
       "date": "2026-12-17",
-      "source": "https://www.sec.gov/Archives/edgar/data/1756064/000149315226057180/0001493152-26-057180-index.htm"
+      "source": "https://www.sec.gov/Archives/edgar/data/1756064/000149315226057180/0001493152-26-057180-index.htm",
+      "description": "Fintech platform enabling small businesses to issue bonds."
     },
     {
       "name": "ConsumerDirect, Inc",
@@ -804,16 +773,6 @@
       "description": "Develops and commercializes pharmaceutical products."
     },
     {
-      "name": "AUDDIA INC.",
-      "cik": "0001554818",
-      "status": "priced",
-      "confidence": 99,
-      "signal": "Final prospectus filed, deal priced",
-      "date": "2026-12-16",
-      "source": "https://www.sec.gov/Archives/edgar/data/1554818/000168316826009591/0001683168-26-009591-index.htm",
-      "description": "Medical device company producing hearing aids"
-    },
-    {
       "name": "American Barrick Gold Corp",
       "cik": "0002162540",
       "status": "filed",
@@ -860,7 +819,8 @@
       "confidence": 90,
       "signal": "F-1 filed (foreign issuer)",
       "date": "2026-12-15",
-      "source": "https://www.sec.gov/Archives/edgar/data/1916241/000118518526006056/0001185185-26-006056-index.htm"
+      "source": "https://www.sec.gov/Archives/edgar/data/1916241/000118518526006056/0001185185-26-006056-index.htm",
+      "description": "Zero-knowledge proof infrastructure for blockchain applications."
     },
     {
       "name": "AEI CapForce II Investment Corp",
