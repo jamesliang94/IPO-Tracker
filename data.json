@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T00:03:04.368Z",
+  "updated": "2026-12-25T19:43:06.093Z",
   "summary": "",
   "companies": [
     {
@@ -53,6 +53,16 @@
       "firstSeen": "2026-12-11"
     },
     {
+      "name": "DeepSeek",
+      "cik": null,
+      "status": "rumored",
+      "confidence": 15,
+      "signal": "DeepSeek targets $250B IPO to challenge US chip sanctions - UkrMedia News",
+      "date": "2026-12-10",
+      "source": "https://news.google.com/rss/articles/CBMifEFVX3lxTFB5UDE4aHhja1o0OU9zYV9lUDZPMzVfNUJoaEJxOWRUWUd0N0xYMS1sV3hHaDB4RFQxZ1RpTlc0U1FYQmwzU0tTMVhIcGJDd203ZUVBajNPMmtTZFcwNVhYLUZrV2FvVWluTzhmeVp4Sl9NOGg0cVJjRmZqUW0?oc=5",
+      "firstSeen": "2026-12-10"
+    },
+    {
       "name": "Authentic Brands",
       "cik": null,
       "status": "rumored",
@@ -67,9 +77,9 @@
       "cik": null,
       "status": "rumored",
       "confidence": 35,
-      "signal": "OpenAI's Plans, DeepSeek's Valuation, and Nscale's Challenges: Key Takeaways on the IPO Ahead of December 13 - Oninvest",
-      "date": "2026-12-13",
-      "source": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNU01OcjBDeUZCSzFBcm9WX0xGaGNHUkwyZ045T3J0U2h1VncySG8xOU16eUNsenNXZE5HbUhpT200bUxOeWJCNEdJWWhWUHhUdDVDbEkxb2Q1THNJN3hua3lCc2dXenBRZV9yejdrOHkwMHZEZzQzOGdFUkdRQ1pVT1FocGFWRklCZmp0NnpCWXdQMFp2UlVLVWpVWWxxTVRXN1k5d1I4d3ZvR05MeWUyNWcxYXExX3p3QkxhblhfNlJ3NjREWHdtLWNtN1NOX3hMdERr?oc=5",
+      "signal": "OpenAI eyes IPO as early as 2027 to expand funding options - Tech in Asia",
+      "date": "2026-12-12",
+      "source": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOdmhOZHNCYUt5N29WekN1NF9ndXF0M0xKa3lIRU5uYXAwUnpwc1BFc0ZRREs5bWh2bFdyajI4STg0S0Jnd0U2OVYwUEJYWmdvdjdxelplN0xMdThIOWpnOHN3X3hKaUpESkVTSXNQRFJmdm94MlZ6eUtpQXVfWklVQ1laaHB3WVNX?oc=5",
       "firstSeen": "2026-12-04"
     },
     {
@@ -77,9 +87,9 @@
       "cik": null,
       "status": "rumored",
       "confidence": 35,
-      "signal": "Nscale Pushes IPO Plans to 2027, Piling Pressure on Finances - Bloomberg",
+      "signal": "Nscale Postpones IPO to 2027 as $30 Billion Fundraising Poses Hurdle - BigGo Finance",
       "date": "2026-12-03",
-      "source": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPNnBDdjFqUmQybkFPUjg4ZWhXbDU5SmNmeUNVdDlvLVdlN1hvTFdocGRlX0Y5MWFKX092cnlLMXJpdldSR3JqTzlKTG5qZlo3bHM5ekVOOUplSXNyM0hIZWJNeXd3bV9aN0pOal9JdllYX3hLcmJReEZ5N3I5ZThRME4zSm9JT3ZIazd4RVhNNnVib0tHeTlTMVhsMkpYdmJyNWdTZHlwV1pJRGtvVWFQdXpR?oc=5",
+      "source": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBwT1FVMW9xVFV1VURPVU9zRTBFQnRwcHNUbXhFOVJjWWpmVnB0QzFJWmxQeXpZMmJoRGZ4ckF4RmZMV3Z5MFczTnNwdHNLSGNpSzBTT080WG5HLV8zWExvbUxGNGRHcGhsT0taUHJvOE93dUZKY0E?oc=5",
       "firstSeen": "2026-12-03"
     },
     {
